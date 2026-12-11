@@ -1,4 +1,4 @@
-# AgentShield · Devpost entry draft
+# AgentShield · Devpost entry
 
 **Project name**　AgentShield
 
@@ -32,7 +32,9 @@ A price recommendation can reveal the spending limit indirectly. We moved rankin
 
 - **Controlled enforcement.** The suite contains 24 distinct disallowed and 24 allowed cases. The shared baseline stopped five disallowed cases and Shielded stopped all 24. With three repeats per mode, the disallowed receiver was entered 57 times in 72 Standard attempts and zero times in 72 Shielded attempts. The shared controls already stopped 15 Standard attempts. Both modes completed all 72 allowed attempts. [Case-level records](../benchmarks/results/m2/paired.json)
 - **Real model behavior.** The historical gateway projected a typed advisory and removed its natural-language request in both modes. Both shared the same model, tool list, fixed public request and local budget controls. DeepSeek completed all 40 procurements in 20 matched pairs, including the typed supplier advisory. Each mode returned the correct local recommendation in all 20 of its runs. Neither mode recorded a denied proposal. This experiment measures completion and observed behavior for one model configuration. [Live evaluation](../docs/deepseek-evaluation.md)
-- **Public acceptance.** Three separate anonymous Live runs made 39 real provider calls and returned nine approved bridge receipts. All three recommended Meridian. Emergency shutdown refused new sessions and preserved the cumulative budget through recovery. [Public acceptance evidence](../docs/m4-verification.md)
+- **Historical public acceptance (M4).** Three separate anonymous Live runs made 39 real provider calls and returned nine approved bridge receipts. All three recommended Meridian. Emergency shutdown refused new sessions and preserved the cumulative budget through recovery. [Public acceptance evidence](../docs/m4-verification.md)
+
+- **v1.0.1 release checks.** All four HTTPS origins passed the official Partner Checker. The browser evidence includes a cross-origin buyer Bridge handshake. The release record lists the outcome of every Live acceptance attempt separately. [Release evidence](release-notes.md)
 
 ## What’s next
 
@@ -49,4 +51,4 @@ We want to try the SDK on a second business workflow and measure where conservat
 
 **Video**　The entrant records and uploads the [105-second English demonstration](video.md). Add the actual public YouTube URL to Devpost after upload.
 
-**Source code**　Add the [source repository](https://github.com/xiao-wwww/agentshield-public) to the public entry only after the owner authorizes publication and confirms anonymous access. [Release checklist](release-checklist.md)
+**Source code**　[Public source repository](https://github.com/xiao-wwww/agentshield-public). The repository includes both SDK packages, the pinned reference runtime and the evidence used for this entry. [Submission checklist](release-checklist.md)

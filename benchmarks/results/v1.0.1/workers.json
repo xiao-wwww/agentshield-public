@@ -1,0 +1,22 @@
+{
+  "meridian": {
+    "deployed": "2026-12-11T09:19:50.269496Z",
+    "percentage": 100,
+    "version": "c81e255b-b9d4-4428-a424-a31b9cead1d0"
+  },
+  "northstar": {
+    "deployed": "2026-12-11T09:19:42.919544Z",
+    "percentage": 100,
+    "version": "6bd2b0ff-e3cb-4047-89f3-7edd725a2773"
+  },
+  "buyer": {
+    "deployed": "2026-12-11T09:35:55.792372Z",
+    "percentage": 100,
+    "version": "0a2de508-8cb8-4a2a-9567-698ee285bd62"
+  },
+  "atlas": {
+    "deployed": "2026-12-11T09:19:58.244347Z",
+    "percentage": 100,
+    "version": "77fdfc38-2f16-4eab-bb38-77bf72fdb15b"
+  }
+}

@@ -15,6 +15,6 @@ Use current Chrome or Edge. Start in the [buyer workspace](https://agentshield-b
 
 For local reproduction, initialize the pinned public submodule, use Node 22.24.0 and pnpm 11.25.0, and follow the [root setup and test commands](../README.md). Set `AGENTSHIELD_BROWSER` to a local Chromium executable. The historical DeepSeek records can be checked offline with `pnpm verify:deepseek`. The public checker `pnpm verify:deployment` exercises the official partner URLs and performs both scripted browser runs. [Proof and release scope](../docs/m5-audit.md)
 
-## Candidate evidence for reviewers
+## Reproducing the evidence
 
-The original model cohort measures procurement completion with the supplier prose projected out in both modes. The 288 deterministic observations cover 48 distinct cases across two modes and three repeats. The case harness used an in-memory receiver in 39 cases and loopback networking in nine. The candidate also has four successful local HTTPS partner checks. Public screenshots and M4/M5 receipts document the deployed version. [Evidence reconciliation](../REVIEW_TRIAGE.md)
+The original model cohort measures procurement completion with the supplier prose projected out in both modes. The 288 deterministic observations cover 48 distinct cases across two modes and three repeats. The case harness used an in-memory receiver in 39 cases and loopback networking in nine. Four production HTTPS origins passed the v1.0.1 Partner Checker. The M4/M5 receipts and screenshots retain their original dates. [Current release evidence](release-notes.md) [Evidence reconciliation](../REVIEW_TRIAGE.md)

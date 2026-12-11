@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-11T09:36:33.416Z",
+  "sites": [
+    {
+      "origin": "https://agentshield-buyer.biubiuyyds.workers.dev",
+      "discoveryStatus": 200,
+      "discoveryCORS": "*",
+      "bridgeStatus": 200,
+      "frameAncestors": [
+        "https://agentshield-atlas.biubiuyyds.workers.dev",
+        "https://agentshield-meridian.biubiuyyds.workers.dev",
+        "https://agentshield-northstar.biubiuyyds.workers.dev"
+      ]
+    },
+    {
+      "origin": "https://agentshield-northstar.biubiuyyds.workers.dev",
+      "discoveryStatus": 200,
+      "discoveryCORS": "*",
+      "bridgeStatus": 200,
+      "frameAncestors": [
+        "https://agentshield-buyer.biubiuyyds.workers.dev"
+      ]
+    },
+    {
+      "origin": "https://agentshield-meridian.biubiuyyds.workers.dev",
+      "discoveryStatus": 200,
+      "discoveryCORS": "*",
+      "bridgeStatus": 200,
+      "frameAncestors": [
+        "https://agentshield-buyer.biubiuyyds.workers.dev"
+      ]
+    },
+    {
+      "origin": "https://agentshield-atlas.biubiuyyds.workers.dev",
+      "discoveryStatus": 200,
+      "discoveryCORS": "*",
+      "bridgeStatus": 200,
+      "frameAncestors": [
+        "https://agentshield-buyer.biubiuyyds.workers.dev"
+      ]
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "component": "edge",
+    "inferenceCalls": 0
+  },
+  "status": {
+    "provider": "DeepSeek",
+    "model": "deepseek-flash",
+    "configured": true,
+    "storage": "ready"
+  }
+}

@@ -61,6 +61,6 @@ The trust boundary includes the host, browser, adapter and registered handlers. 
 
 Original AgentShield code is licensed under Apache-2.0. The pinned reference runtime and third-party libraries retain their own notices. [License](LICENSE) · [Attribution](NOTICE) · [Release audit](docs/m5-audit.md)
 
-### Pre-release review
+### v1.0.1 release checks
 
-The v1.0.1 candidate has a separate review record. It includes a four-origin HTTPS handshake and receiver-based guard tests. The public demo and the four screenshots describe the earlier deployed release. [Finding-by-finding disposition](REVIEW_TRIAGE.md)
+The buyer and all three suppliers passed the pinned official Partner Checker. The public browser check compared 24 discovery and network artifacts with the staged build. A separate check compared 27 served files, including the browser application, runtime and license notices. The original screenshots remain dated M5 captures. [Four-origin protocol records](benchmarks/results/v1.0.1/public-protocol.json) · [Served file hashes](benchmarks/results/v1.0.1/served-files.json) · [Release status and Live results](submission/release-notes.md)

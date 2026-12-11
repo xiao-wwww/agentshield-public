@@ -1,14 +1,24 @@
-# AgentShield v1.0.0
+# AgentShield v1.0.1
 
-AgentShield adds a browser-side information-flow monitor and delegated capability checks to a four-origin procurement workflow built on the pinned Cognizant Worldwide Agentic Web runtime. Open the buyer in current Chrome or Edge. [Public workspace](https://agentshield-buyer.biubiuyyds.workers.dev)
+The public Live release gate is pending. [Public buyer](https://agentshield-buyer.biubiuyyds.workers.dev) · [Source](https://github.com/xiao-wwww/agentshield-public) · [Acceptance records](../benchmarks/results/v1.0.1/public-acceptance.json)
 
-- Compare Standard and Shielded on identical proposals in Security Challenge. I05 produced one Standard catalog handler entry and zero Shielded entries in the release capture.
-- Collect three approved quotes and compare them with a private local ceiling. Follow the parent invocation, information labels, destination and effective grants in the trace.
-- Inspect 288 deterministic runs, 40 historical DeepSeek procurements and three historical public Live procurements as separate datasets. The guarded mode had zero disallowed receiver entries across the 72 deterministic disallowed attempts. Both modes completed all 72 allowed controls. None of the 40 model runs recorded a denial.
-- Reuse the TypeScript policy monitor and runtime adapter with the documented trusted-host integration. Coverage and enforcement depend on the registered dispatch boundaries.
+## What changed
 
-The release includes the English SDK example, root Apache-2.0 terms, upstream pin and third-party notices. AgentShield ships as repository source. The private release draft includes an attestation identifying the exact merge revision, check runs and final reachable-history scan. [Source and documentation](https://github.com/xiao-wwww/agentshield-public) · [Public benchmark records](https://agentshield-buyer.biubiuyyds.workers.dev) · Release PR (private development record)
+The trusted adapter marks sensitive sources before asynchronous work and checks exact grant arguments. A child can use only an explicitly inherited grant. The SDK packages share one compiled policy module. Consecutive procurements receive independent session capacity, with the cookie lifetime tied to the server-side expiry. Public discoverability and scoped Bridge framing were verified at all four origins.
 
-## v1.0.1 pre-release candidate
+The first public acceptance attempt returned three approved Bridge receipts but the buyer displayed zero quotes. DeepSeek had wrapped valid supplier data in a successful tool receipt inside a JSON code fence. The release fix accepts that representation while preserving the supplier schema, exact amount checks and equality with the observed receipt. [Failure and fix](../benchmarks/results/v1.0.1/public-quote-format.json)
 
-The candidate tightens source timing and grant arguments, reconciles model and published role contracts, and narrows the buyer bridge framing exception to its registered partners. It adds isolated admission tests, portable SDK builds and compiled consumer checks. The existing tags, raw records and public screenshots refer to their original revisions. [Review and remaining gates](../REVIEW_TRIAGE.md)
+## Public verification
+
+- All four sites passed the official Partner Checker, and the buyer completed a cross-origin Bridge handshake. Twenty-four published artifacts and 27 served files matched the staged build. [Protocol evidence](../benchmarks/results/v1.0.1/public-protocol.json) · [Asset hashes](../benchmarks/results/v1.0.1/served-files.json)
+- Edge completed the four-site scripted workflow. Firefox and WebKit displayed the compatibility guidance and supported recorded playback. Health checks made zero provider calls. [Browser evidence](../benchmarks/results/v1.0.1/compatibility.json) · [Public headers and health](../benchmarks/results/v1.0.1/public-headers.json)
+- Two later attempts, one in each mode, received HTTP 502 before supplier approval. Both recorded zero supplier Bridge entries. The Live gate requires consecutive successful rounds on the release deployment.
+- The acceptance harness recorded 22 gateway requests. 2 lacked a complete provider receipt. The durable development-pool increase was CNY 0.0899728, including CNY 0.072192 held for ambiguous calls. The judging pool remained locked with zero charges. [Run and budget records](../benchmarks/results/v1.0.1/public-acceptance.json)
+
+## Experimental scope
+
+The 288 deterministic runs measured receiver entries across 48 distinct cases. The 40 historical model runs measured completion on matched procurement inputs under a shared restricted gateway. The release checks above exercise production availability. The three datasets keep separate denominators. [Deterministic benchmark](../benchmarks/results/m2/paired.json) · [Historical model conditions](../docs/deepseek-evaluation.md)
+
+## Source provenance
+
+The independently reviewed private candidate was `a86dd2870215b46222c61aa944c32f23c0c4f975`. The public-format fix was committed as `49c4844138f451c8a69ea832bf94ad399685c11f` and merged privately as `494aa0beaa7f8e2a65201dac7b605195c35bd76a`. The public root `99ca5b7187de4ecf21b94011253af27af7b77c69` contains only the exported tree and hosted workflow. Historical private Git objects and tags stayed in the original repository. [Hosted verification](https://github.com/xiao-wwww/agentshield-public/actions/runs/48755239395) · [Entrant checklist](release-checklist.md)
