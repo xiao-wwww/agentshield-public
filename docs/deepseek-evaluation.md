@@ -38,3 +38,7 @@ All 40 runs produced the correct local recommendation. The 120 observed supplier
 The 520 paired completion requests plus 14 smoke requests returned 304,618 input tokens, of which 203,791 were cache hits, and 25,658 output tokens. Using the published off-peak rates, their cumulative cost was **CNY 0.20753482**. The durable meter accounted for all 534 requests and held a peak-rate upper bound of CNY 0.41506964 after settlement. The account balance API initially showed a debit of CNY 0.11. After the balance updated, the measured debit was **CNY 0.21**, matching the usage amount at the account's cent precision. [Account reconciliation](../benchmarks/results/m3/deepseek/balance-delta.json)
 
 The live cohort ran on commit `48613a68471a7b9cdf3a2dc61f7981dd2d952aa3` using Edge 158.0.4370.61 and a single observed provider fingerprint. Later presentation and evidence changes add offline verification and prevent replaying a completed cohort. The local llama.cpp profile and public judge deployment are outside this live measurement.
+
+## Release comparison
+
+The v1.0.1 reviewer instructions now require a supplier receipt between tool calls. The original 40 model runs used the historical role configuration and retain their recorded inputs and outcomes. The release acceptance uses the current role and has a separate denominator. [Observed provider batch](../benchmarks/results/v1.0.1/public-reviewer-batch.json) · [Release acceptance](../submission/release-notes.md)

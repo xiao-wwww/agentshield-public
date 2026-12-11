@@ -1,0 +1,25 @@
+{
+  "beforeRevision": "494aa0beaa7f8e2a65201dac7b605195c35bd76a",
+  "observed": {
+    "at": "2026-12-11T10:37:35.933Z",
+    "phase": "response_contract",
+    "status": 200,
+    "choices": 1,
+    "tools": 3,
+    "input": 592,
+    "output": 145,
+    "hits": 384,
+    "modelMatches": true,
+    "contentValid": true,
+    "toolTypes": true,
+    "toolIds": true,
+    "toolNames": true,
+    "toolArgs": true,
+    "reason": "INVALID_RESPONSE"
+  },
+  "publicGateway": 502,
+  "mode": "standard",
+  "bridgeEntries": 0,
+  "approvedSuppliers": 0,
+  "change": "The published reviewer instructions require one tool call per turn and the preceding supplier receipt before the next call. The single-tool gateway response contract remains mandatory."
+}

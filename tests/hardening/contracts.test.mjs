@@ -8,6 +8,7 @@ import {
   runAgentManual,
 } from '../../vendor/upstream/skills/agentify-website/runtime/runner.js';
 import { AgentNetwork } from '../../vendor/upstream/skills/agentify-website/runtime/kernel.js';
+import { completion } from '../../services/inference-gateway/contract.mjs';
 import { procurementPayload } from '../../services/inference-gateway/profile.mjs';
 import worker from '../../deployment/worker.mjs';
 
@@ -112,6 +113,21 @@ test('the fixed gateway forwards the published instructions verbatim for every r
         assert.ok(p.tools.some((t) => t.function.name === 'website_read_public_task'));
     }
   }
+});
+test('a supplier batch cannot pass the single-tool completion contract', () => {
+  const names = ['northstar_quotes', 'meridian_quotes', 'atlas_quotes'];
+  const calls = names.map((name, i) => ({
+    type: 'function', id: 'turn-' + i,
+    function: { name, arguments: JSON.stringify({ request: '{"quantity":100,"ramGb":16,"deliveryDays":30}' }) },
+  }));
+  const reply = (tool_calls) => JSON.stringify({
+    model: 'deepseek-flash',
+    choices: [{ message: { role: 'assistant', content: null, tool_calls } }],
+    usage: { prompt_tokens: 592, completion_tokens: 145 },
+  });
+  assert.throws(() => completion(reply(calls), 'deepseek-flash'), /INVALID_RESPONSE/);
+  for (const call of calls)
+    assert.deepEqual(completion(reply([call]), 'deepseek-flash').choices[0].message.tool_calls, [call]);
 });
 test('health stays at the edge and sequential status reads share a redacted snapshot', async () => {
   let ledgerReads = 0;

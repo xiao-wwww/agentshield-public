@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-11T09:53:11.102Z",
+  "repository": "https://github.com/xiao-wwww/agentshield-public",
+  "visibility": "public",
+  "license": "Apache-2.0",
+  "revision": "99ca5b7187de4ecf21b94011253af27af7b77c69",
+  "requests": "Anonymous HTTPS without a credential or Authorization header",
+  "upstreamInitializedWithoutCredentialHelper": "7d99d6361743812963d071c65705a151e1e09293",
+  "publicRunner": [
+    "windows-2022"
+  ],
+  "hostedSourceCheck": "https://github.com/xiao-wwww/agentshield-public/actions/runs/48755239395/job/149880874402",
+  "matched": [
+    {
+      "path": "README.md",
+      "sha256": "8be009989915e4bb5d51c58966f909941a9d551749798c121757a9646bc855dc"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "73e04544c965d46d732708b85709a696b73fca3910de04256436da0f1b5b316c"
+    },
+    {
+      "path": ".gitmodules",
+      "sha256": "a7b7fae853b50895c206936467c1b3b0e7c9a53922890e0c1e226bec8435ebae"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "62ac9657d26d0cfd0eeb082ee384d88649b92ee58560ff591ba43b75a34eb0be"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "092cba6bba6886ded1afefd900ee39ddf65661e3bc8851dc13886dddd81bb0a2"
+    },
+    {
+      "path": "PROJECT_SPEC.md",
+      "sha256": "4366b0a49a304a7b2767498a484d6db53b19c787c531f1c1a14a7014b1184736"
+    }
+  ]
+}
