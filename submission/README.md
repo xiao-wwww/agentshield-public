@@ -34,7 +34,7 @@ A price recommendation can reveal the spending limit indirectly. We moved rankin
 - **Real model behavior.** The historical gateway projected a typed advisory and removed its natural-language request in both modes. Both shared the same model, tool list, fixed public request and local budget controls. DeepSeek completed all 40 procurements in 20 matched pairs, including the typed supplier advisory. Each mode returned the correct local recommendation in all 20 of its runs. Neither mode recorded a denied proposal. This experiment measures completion and observed behavior for one model configuration. [Live evaluation](../docs/deepseek-evaluation.md)
 - **Historical public acceptance (M4).** Three separate anonymous Live runs made 39 real provider calls and returned nine approved bridge receipts. All three recommended Meridian. Emergency shutdown refused new sessions and preserved the cumulative budget through recovery. [Public acceptance evidence](../docs/m4-verification.md)
 
-- **v1.0.1 release checks.** All four HTTPS origins passed the official Partner Checker. The browser evidence includes a cross-origin buyer Bridge handshake. The release record lists the outcome of every Live acceptance attempt separately. [Release evidence](release-notes.md)
+- **v1.0.1 release checks.** All four HTTPS origins passed the official Partner Checker. The browser evidence includes a cross-origin buyer Bridge handshake. In the same browser, Standard and Shielded then completed consecutive real DeepSeek procurements with six approved supplier receipts and 26 successful model calls. Both selected Meridian. The release record includes the earlier failures and diagnostic calls. [Release evidence](release-notes.md)
 
 ## What’s next
 

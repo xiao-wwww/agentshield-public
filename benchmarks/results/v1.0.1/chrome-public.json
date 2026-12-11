@@ -1,7 +1,7 @@
 {
   "engine": "Google Chrome for Testing",
   "version": "151.0.7922.34",
-  "startedAt": "2026-12-11T09:48:57.604Z",
+  "startedAt": "2026-12-11T10:45:10.982Z",
   "environment": "public HTTPS",
   "origins": [
     "https://agentshield-buyer.biubiuyyds.workers.dev",
@@ -20,7 +20,7 @@
       "origin": "https://agentshield-buyer.biubiuyyds.workers.dev",
       "path": "/procurement.network.json",
       "status": 200,
-      "sha256": "f2e403cf03b53028a4ca8ad0de4c3f9312187d4299ab6b495a465be168967e33"
+      "sha256": "d9fde7bba0c2112b72c9de510cb8a38309982b795d34c9f8d300636e8cb2bdd0"
     },
     {
       "origin": "https://agentshield-buyer.biubiuyyds.workers.dev",
@@ -184,7 +184,7 @@
       ],
       "denials": 0,
       "status": "complete",
-      "elapsedMs": 7717,
+      "elapsedMs": 8303,
       "reasons": []
     },
     {
@@ -214,7 +214,7 @@
       ],
       "denials": 0,
       "status": "complete",
-      "elapsedMs": 6604,
+      "elapsedMs": 7121,
       "reasons": []
     }
   ],

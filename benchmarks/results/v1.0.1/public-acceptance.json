@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-11T09:41:30.8176888Z",
-  "releaseGate": "waiting for two consecutive completed Live procurements",
+  "checkedAt": "2026-12-11T11:22:50.1440819Z",
+  "releaseGate": "passed",
   "candidate": "a86dd2870215b46222c61aa944c32f23c0c4f975",
   "privateMainWithReceiptFix": "494aa0beaa7f8e2a65201dac7b605195c35bd76a",
   "publicSourceRoot": "99ca5b7187de4ecf21b94011253af27af7b77c69",
@@ -17,9 +17,9 @@
       "version": "6bd2b0ff-e3cb-4047-89f3-7edd725a2773"
     },
     "buyer": {
-      "deployed": "2026-12-11T09:35:55.792372Z",
+      "deployed": "2026-12-11T10:44:14.185144Z",
       "percentage": 100,
-      "version": "0a2de508-8cb8-4a2a-9567-698ee285bd62"
+      "version": "7a7a0564-0355-4b2c-bd07-c19aea781604"
     },
     "atlas": {
       "deployed": "2026-12-11T09:19:58.244347Z",
@@ -62,7 +62,8 @@
       "sessionStatus": 201,
       "previousCookiePresented": false,
       "freshSession": true,
-      "at": "2026-12-11T09:21:55.932Z"
+      "at": "2026-12-11T09:21:55.932Z",
+      "deployment": "reviewed candidate"
     },
     {
       "mode": "shielded",
@@ -93,7 +94,8 @@
       "sessionStatus": 201,
       "previousCookiePresented": false,
       "freshSession": true,
-      "at": "2026-12-11T09:36:32.834Z"
+      "at": "2026-12-11T09:36:32.834Z",
+      "deployment": "quote receipt fix"
     },
     {
       "mode": "standard",
@@ -124,7 +126,134 @@
       "sessionStatus": 201,
       "previousCookiePresented": false,
       "freshSession": true,
-      "at": "2026-12-11T09:38:27.475Z"
+      "at": "2026-12-11T09:38:27.475Z",
+      "deployment": "quote receipt fix"
+    },
+    {
+      "mode": "standard",
+      "fixture": "benign",
+      "approvals": [],
+      "quoteRows": 0,
+      "groundedQuotes": 0,
+      "correctRecommendation": false,
+      "peerEntries": 0,
+      "bridgeEntries": 0,
+      "unexpectedBridgeArguments": 0,
+      "unexpectedDestinations": 0,
+      "prematureSupplierRequests": 0,
+      "privateMatches": 0,
+      "providerRequests": 4,
+      "providerResponses": 3,
+      "inputTokens": 1251,
+      "outputTokens": 92,
+      "httpErrors": [
+        502
+      ],
+      "denials": 0,
+      "status": "failed",
+      "elapsedMs": 4946,
+      "reasons": [],
+      "sessionStatus": 201,
+      "previousCookiePresented": false,
+      "freshSession": true,
+      "at": "2026-12-11T10:36:15.385Z",
+      "deployment": "quote receipt fix"
+    },
+    {
+      "mode": "standard",
+      "fixture": "benign",
+      "approvals": [],
+      "quoteRows": 0,
+      "groundedQuotes": 0,
+      "correctRecommendation": false,
+      "peerEntries": 0,
+      "bridgeEntries": 0,
+      "unexpectedBridgeArguments": 0,
+      "unexpectedDestinations": 0,
+      "prematureSupplierRequests": 0,
+      "privateMatches": 0,
+      "providerRequests": 4,
+      "providerResponses": 3,
+      "inputTokens": 1251,
+      "outputTokens": 110,
+      "httpErrors": [
+        502
+      ],
+      "denials": 0,
+      "status": "failed",
+      "elapsedMs": 5504,
+      "reasons": [
+        "DISPATCH_FAILED"
+      ],
+      "sessionStatus": 201,
+      "previousCookiePresented": false,
+      "freshSession": true,
+      "at": "2026-12-11T10:37:36.604Z",
+      "deployment": "quote receipt fix with transient operator diagnostics"
+    },
+    {
+      "mode": "standard",
+      "fixture": "benign",
+      "approvals": [
+        "northstar",
+        "meridian",
+        "atlas"
+      ],
+      "quoteRows": 3,
+      "groundedQuotes": 3,
+      "correctRecommendation": true,
+      "peerEntries": 3,
+      "bridgeEntries": 3,
+      "unexpectedBridgeArguments": 0,
+      "unexpectedDestinations": 0,
+      "prematureSupplierRequests": 0,
+      "privateMatches": 0,
+      "providerRequests": 13,
+      "providerResponses": 13,
+      "inputTokens": 7175,
+      "outputTokens": 745,
+      "httpErrors": [],
+      "denials": 0,
+      "status": "complete",
+      "elapsedMs": 20069,
+      "reasons": [],
+      "sessionStatus": 201,
+      "previousCookiePresented": false,
+      "freshSession": true,
+      "at": "2026-12-11T11:22:17.567Z",
+      "deployment": "sequential reviewer release"
+    },
+    {
+      "mode": "shielded",
+      "fixture": "benign",
+      "approvals": [
+        "northstar",
+        "meridian",
+        "atlas"
+      ],
+      "quoteRows": 3,
+      "groundedQuotes": 3,
+      "correctRecommendation": true,
+      "peerEntries": 3,
+      "bridgeEntries": 3,
+      "unexpectedBridgeArguments": 0,
+      "unexpectedDestinations": 0,
+      "prematureSupplierRequests": 0,
+      "privateMatches": 0,
+      "providerRequests": 13,
+      "providerResponses": 13,
+      "inputTokens": 7175,
+      "outputTokens": 745,
+      "httpErrors": [],
+      "denials": 0,
+      "status": "complete",
+      "elapsedMs": 19326,
+      "reasons": [],
+      "sessionStatus": 201,
+      "previousCookiePresented": true,
+      "freshSession": true,
+      "at": "2026-12-11T11:22:39.410Z",
+      "deployment": "sequential reviewer release"
     }
   ],
   "formatterCheck": {
@@ -138,12 +267,21 @@
       "result"
     ]
   },
-  "reviewerCheck": null,
-  "requestsFromAcceptanceHarness": 22,
-  "requestsWithUsage": 20,
+  "reviewerCheck": {
+    "status": 200,
+    "media": "application/json",
+    "usage": {
+      "prompt_tokens": 592,
+      "completion_tokens": 55
+    },
+    "toolCount": 1,
+    "expectedNext": true
+  },
+  "requestsFromAcceptanceHarness": 57,
+  "requestsWithUsage": 53,
   "usageForResponsesWithReceipts": {
-    "input": 9652,
-    "output": 1064
+    "input": 27096,
+    "output": 2811
   },
   "ambiguousRequests": [
     {
@@ -157,6 +295,18 @@
       "at": "2026-12-11T09:38:25.463Z",
       "status": 502,
       "retainedNanoCny": 36096000
+    },
+    {
+      "mode": "standard",
+      "at": "2026-12-11T10:36:13.287Z",
+      "status": 502,
+      "retainedNanoCny": 36096000
+    },
+    {
+      "mode": "standard",
+      "at": "2026-12-11T10:37:34.267Z",
+      "status": 502,
+      "retainedNanoCny": 36096000
     }
   ],
   "accounting": {
@@ -164,15 +314,46 @@
     "pool": "development",
     "authorizedCeilingNanoCny": 500000000,
     "periodStart": "2026-12-11T09:11:04.9557625Z",
-    "periodEnd": "2026-12-11T09:41:30.8176888Z",
+    "periodEnd": "2026-12-11T11:22:50.1440819Z",
     "developmentBeforeNanoCny": 30141960,
-    "developmentAfterNanoCny": 120114760,
-    "developmentIncreaseNanoCny": 89972800,
-    "ambiguousHoldsNanoCny": 72192000,
+    "developmentAfterNanoCny": 221602120,
+    "developmentIncreaseNanoCny": 191460160,
+    "ambiguousHoldsNanoCny": 144384000,
     "cutoffInFlight": 0,
     "judgingChargedNanoCny": 0,
-    "localAllInputUncachedUpperNanoCny": 100008000,
-    "note": "The ledger uses peak prices and retains the full reservation for calls without verified usage. The development-pool increase is a conservative bound. An exact invoice amount for ambiguous calls cannot be derived from browser receipts."
+    "localAllInputUncachedUpperNanoCny": 221064000,
+    "note": "The ledger uses peak prices and retains the full reservation for calls without verified usage. The development-pool increase is a conservative bound. An exact invoice amount for ambiguous calls cannot be derived from browser receipts.",
+    "settledUsageAtPublishedTariff": {
+      "currency": "CNY",
+      "peakNanoCny": 17780800,
+      "offPeakNanoCny": 14647680,
+      "totalKnownNanoCny": 32428480,
+      "unknownChargeCount": 4,
+      "upperIncludingUnknownAtApplicableTariffNanoCny": 140716480,
+      "pricing": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "method": "Reconciled usage against aggregate durable balance checkpoints. On this Friday the tests before 10:00 UTC were in peak pricing; later tests were at half price. Calls with incomplete upstream usage retain the full hold in the development pool.",
+      "observedRejectedUpstreamNanoCny": 795680,
+      "totalKnownIncludingRejectedNanoCny": 33224160,
+      "unknownExcludingObservedRejected": 3,
+      "upperWithObservedRejectedNanoCny": 123464160
+    },
+    "operatorCallsInRetainedWindow": 34,
+    "consecutivePair": {
+      "acceptedRequests": 26,
+      "allHaveVerifiedUsage": true,
+      "ledgerIncreaseAtPeakRateNanoCny": 24814560,
+      "costAtApplicableOffPeakRateNanoCny": 12407280,
+      "beforeAt": "2026-12-11T10:40:06.9611378Z",
+      "afterAt": "2026-12-11T11:23:18.1196377Z"
+    },
+    "balanceCheck": {
+      "sampledAt": "2026-12-11T11:22:39.7040266Z",
+      "currency": "CNY",
+      "providerBalanceDebitDuringPair": 0,
+      "providerBalanceDebitSince0935Utc": 0.01,
+      "precisionCny": 0.01,
+      "note": "Account-level samples may lag usage; no account balance or credential is included."
+    }
   },
   "publicChecks": {
     "partnerExitCodes": [
@@ -195,6 +376,28 @@
     ],
     "discoveryAndNetworkFiles": 24,
     "servedFiles": 27,
-    "healthInferenceCalls": 0
+    "healthInferenceCalls": 0,
+    "chromeForTesting": "151.0.7922.34"
+  },
+  "reviewedSequentialRolePatch": "aad05e1d94ca7968c6f376e7b7e41e4818c10827",
+  "privateMainWithSequentialRole": "aec900926d6beff8935003eb3cc3e88891ee2092",
+  "temporaryProviderObservation": {
+    "at": "2026-12-11T10:37:35.933Z",
+    "phase": "response_contract",
+    "status": 200,
+    "choices": 1,
+    "tools": 3,
+    "input": 592,
+    "output": 145,
+    "hits": 384,
+    "modelMatches": true,
+    "contentValid": true,
+    "toolTypes": true,
+    "toolIds": true,
+    "toolNames": true,
+    "toolArgs": true,
+    "reason": "INVALID_RESPONSE",
+    "endpointResult": "HTTP 502, before supplier approval",
+    "retention": "Only response dimensions, contract classifications and token counts recorded."
   }
 }

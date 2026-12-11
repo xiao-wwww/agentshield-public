@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T09:36:26.187Z",
+  "checkedAt": "2026-12-11T10:44:54.653Z",
   "sites": [
     "buyer",
     "northstar",
@@ -7,7 +7,7 @@
     "atlas"
   ],
   "before": {
-    "at": "2026-12-11T09:36:20.017Z",
+    "at": "2026-12-11T10:44:52.292Z",
     "health": {
       "status": "ok",
       "component": "edge",
@@ -62,7 +62,7 @@
     {
       "site": "buyer",
       "path": "/",
-      "sha256": "c9c700ef2e43439e5177628010908ee49c30fe681cd7a69b761474c5148d3de1"
+      "sha256": "6402630f87fa2ccb711b0a0ce060ea69eb8d5e9ce851fececf4d7a434b311aba"
     },
     {
       "site": "buyer",
@@ -71,8 +71,8 @@
     },
     {
       "site": "buyer",
-      "path": "/assets/index-2fvUtlf-.js",
-      "sha256": "683f4c3c089a01d5bd20aa12b7070efda8658d3672fdf8d6b086b2cd0cb8d2c6"
+      "path": "/assets/index-2Ux48NV9.js",
+      "sha256": "29dfa42f6406206cd36bbedf14ae7879799a387a06f45d4331496e6c336b93a6"
     },
     {
       "site": "buyer",

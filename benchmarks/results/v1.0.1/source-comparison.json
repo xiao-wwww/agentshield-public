@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-11T10:51:30.845Z",
+  "privateReleaseRevision": "aec900926d6beff8935003eb3cc3e88891ee2092",
+  "publicComparedRevision": "0de6ecb19ae3df4c1f43c6f46edef29fc530b983",
+  "identicalGitEntriesOutsideMarkdownAndWorkflow": 226,
+  "markdownFilesWithPublicationEdits": 16,
+  "omittedPrivateOperationalScripts": 2,
+  "extraPublicFilesConstrainedToReleaseReceipts": 8,
+  "publicRunner": "windows-2022",
+  "mismatchedProductEntries": 0
+}
