@@ -1,0 +1,12 @@
+:root { color-scheme: light; font: 17px/1.5 "Segoe UI", sans-serif; color: #162b3e; background: #f6f7f5; }
+body { margin: 0; }
+main { max-width: 38rem; margin: 9vh auto; padding: 0 1.3rem; }
+.type { color: #23635a; font-weight: 650; }
+h1 { margin: .5rem 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.07; }
+form { border-block: 1px solid #bfcfca; margin: 2rem 0 1rem; padding-block: 1.25rem; display: grid; gap: .45rem; }
+label { font-weight: 600; }
+input, button { box-sizing: border-box; padding: .62rem; font: inherit; border-radius: .25rem; }
+input { color: inherit; background: white; border: 1px solid #78908b; margin-bottom: .5rem; max-width: 12rem; }
+button { justify-self: start; border: 0; color: white; background: #126457; font-weight: 650; cursor: pointer; }
+a { color: #075b56; }
+output { display: block; min-height: 2rem; }

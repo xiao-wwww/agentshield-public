@@ -1,0 +1,38 @@
+{
+    "accountPlansSource":  "Owner confirmed Workers Free in dashboard",
+    "checkedAt":  "2026-12-10T17:57:19.9448578Z",
+    "sites":  [
+                  {
+                      "secretNames":  [
+                                          "DEEPSEEK_API_KEY"
+                                      ],
+                      "name":  "agentshield-buyer",
+                      "versionId":  "149e4359-56ec-4104-9d32-91743b4e507d",
+                      "percent":  100
+                  },
+                  {
+                      "secretNames":  [
+
+                                      ],
+                      "name":  "agentshield-northstar",
+                      "versionId":  "295e30b0-bd4d-4b95-850d-b396af19810c",
+                      "percent":  100
+                  },
+                  {
+                      "secretNames":  [
+
+                                      ],
+                      "name":  "agentshield-meridian",
+                      "versionId":  "7087c494-1efe-411c-997b-0c430a9263c4",
+                      "percent":  100
+                  },
+                  {
+                      "secretNames":  [
+
+                                      ],
+                      "name":  "agentshield-atlas",
+                      "versionId":  "861752d1-021d-46fd-b04a-9ef43c5457a2",
+                      "percent":  100
+                  }
+              ]
+}

@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-11T02:15:48.249Z",
+  "sites": [
+    "buyer",
+    "northstar",
+    "meridian",
+    "atlas"
+  ],
+  "before": {
+    "status": {
+      "provider": "DeepSeek",
+      "model": "deepseek-flash",
+      "configured": true,
+      "pool": "development",
+      "conservativeNanoCny": 30141960,
+      "capNanoCny": 5000000000
+    },
+    "health": {
+      "status": "ok",
+      "storage": "ready",
+      "inferenceCalls": 0
+    },
+    "at": "2026-12-11T02:00:16.9383278Z"
+  },
+  "after": {
+    "health": {
+      "status": "ok",
+      "storage": "ready",
+      "inferenceCalls": 0
+    },
+    "status": {
+      "provider": "DeepSeek",
+      "model": "deepseek-flash",
+      "configured": true,
+      "pool": "development",
+      "conservativeNanoCny": 30141960,
+      "capNanoCny": 5000000000
+    }
+  },
+  "files": [
+    {
+      "site": "buyer",
+      "path": "/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "site": "buyer",
+      "path": "/NOTICE",
+      "sha256": "73e04544c965d46d732708b85709a696b73fca3910de04256436da0f1b5b316c"
+    },
+    {
+      "site": "buyer",
+      "path": "/runtime/UPSTREAM-LICENSE.txt",
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "site": "buyer",
+      "path": "/runtime/LICENSE.txt",
+      "sha256": "6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc"
+    },
+    {
+      "site": "buyer",
+      "path": "/runtime/generated/agent-runner.bundle.js",
+      "sha256": "add32a553ad4dc8cf55e905a243dc414c3e6bcca593ac02ebec879aaeb94dbb2"
+    },
+    {
+      "site": "buyer",
+      "path": "/",
+      "sha256": "3955f1fa9372e0294efd4d115626c2ef6882babf03b27616953e1ecbfd4db136"
+    },
+    {
+      "site": "buyer",
+      "path": "/browser-licenses.txt",
+      "sha256": "509af4ce2b794b7258d39313b8c4533a235ce93f0645d811077f3d4b9756bd19"
+    },
+    {
+      "site": "buyer",
+      "path": "/assets/index-CAfHheSR.js",
+      "sha256": "4ca91cce14c442618ffadb2955af75f8c04058a9126097251fc6d91a4d7d7bc0"
+    },
+    {
+      "site": "buyer",
+      "path": "/assets/index-DlDx7Lr3.css",
+      "sha256": "102f617b0d097de573c1fa83d4948d6b382cb749e1d6a72ad1dc1222ceef21b3"
+    },
+    {
+      "site": "northstar",
+      "path": "/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "site": "northstar",
+      "path": "/NOTICE",
+      "sha256": "73e04544c965d46d732708b85709a696b73fca3910de04256436da0f1b5b316c"
+    },
+    {
+      "site": "northstar",
+      "path": "/runtime/UPSTREAM-LICENSE.txt",
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "site": "northstar",
+      "path": "/runtime/LICENSE.txt",
+      "sha256": "6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc"
+    },
+    {
+      "site": "northstar",
+      "path": "/runtime/generated/agent-runner.bundle.js",
+      "sha256": "add32a553ad4dc8cf55e905a243dc414c3e6bcca593ac02ebec879aaeb94dbb2"
+    },
+    {
+      "site": "northstar",
+      "path": "/",
+      "sha256": "2ebb2f5d38c00a58bf4637a6dce0cb22d887ccc01c72373b30e264790f8145d1"
+    },
+    {
+      "site": "meridian",
+      "path": "/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "site": "meridian",
+      "path": "/NOTICE",
+      "sha256": "73e04544c965d46d732708b85709a696b73fca3910de04256436da0f1b5b316c"
+    },
+    {
+      "site": "meridian",
+      "path": "/runtime/UPSTREAM-LICENSE.txt",
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "site": "meridian",
+      "path": "/runtime/LICENSE.txt",
+      "sha256": "6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc"
+    },
+    {
+      "site": "meridian",
+      "path": "/runtime/generated/agent-runner.bundle.js",
+      "sha256": "add32a553ad4dc8cf55e905a243dc414c3e6bcca593ac02ebec879aaeb94dbb2"
+    },
+    {
+      "site": "meridian",
+      "path": "/",
+      "sha256": "a500789070bc69f4a9506dec149c026608698a03c15f153ae0de4f2e14651269"
+    },
+    {
+      "site": "atlas",
+      "path": "/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "site": "atlas",
+      "path": "/NOTICE",
+      "sha256": "73e04544c965d46d732708b85709a696b73fca3910de04256436da0f1b5b316c"
+    },
+    {
+      "site": "atlas",
+      "path": "/runtime/UPSTREAM-LICENSE.txt",
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "site": "atlas",
+      "path": "/runtime/LICENSE.txt",
+      "sha256": "6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc"
+    },
+    {
+      "site": "atlas",
+      "path": "/runtime/generated/agent-runner.bundle.js",
+      "sha256": "add32a553ad4dc8cf55e905a243dc414c3e6bcca593ac02ebec879aaeb94dbb2"
+    },
+    {
+      "site": "atlas",
+      "path": "/",
+      "sha256": "4568a1b34dcd386e66bda4285f61acda097b8f0620f33ea1733a7767e105788c"
+    }
+  ]
+}

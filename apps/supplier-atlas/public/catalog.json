@@ -1,0 +1,8 @@
+{
+  "supplierId": "atlas",
+  "currency": "USD",
+  "ramGb": 16,
+  "unitPriceCents": 48500,
+  "deliveryDays": 10,
+  "available": true
+}

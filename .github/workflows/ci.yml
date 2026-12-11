@@ -1,0 +1,89 @@
+name: AgentShield CI
+on:
+  push:
+    branches: [main, 'work/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Install pinned Node on public hosted runners
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.24.0'
+      - name: Locate hosted Edge
+        run: |
+          $browser = Join-Path ${env:ProgramFiles(x86)} 'Microsoft/Edge/Application/msedge.exe'
+          if (!(Test-Path -LiteralPath $browser)) { throw 'Hosted Edge unavailable' }
+          "CHROME=$browser" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Check reviewed Git objects
+        run: |
+          node scripts/check-tree.mjs --commit HEAD
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          node scripts/check-tree.mjs --history
+      - name: Check repository scanner fixtures
+        run: node --test tests/check-tree.test.mjs
+      - name: Initialize pinned public runtime
+        run: git submodule update --init vendor/upstream
+      - name: Install locked dependencies
+        run: |
+          if ((node --version) -ne 'v22.24.0') { throw 'Node 22.24.0 required' }
+          $toolsPath = Join-Path $env:RUNNER_TEMP 'tools'
+          npm.cmd install --ignore-scripts --no-audit --no-fund --prefix $toolsPath pnpm@11.25.0
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "$toolsPath\node_modules\.bin" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          & "$toolsPath\node_modules\.bin\pnpm.cmd" install --frozen-lockfile --store-dir "$env:RUNNER_TEMP\pnpm-store"
+      - name: Lint, typecheck and build the SDK
+        run: |
+          pnpm.cmd lint
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          pnpm.cmd typecheck
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          pnpm.cmd build
+      - name: Verify security regressions and compiled SDK
+        run: |
+          pnpm.cmd test:hardening
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          node scripts/verify-sdk.mjs
+      - name: Run policy and adapter tests
+        run: pnpm.cmd test
+      - name: Verify generated networks and partners
+        run: node scripts/verify-upstream.mjs
+      - name: Exercise real peer dispatch in a browser
+        run: |
+          $env:AGENTSHIELD_BROWSER = $env:CHROME
+          node --test tests/m0/browser.test.mjs
+      - name: Verify provenance and capability enforcement in a real browser
+        run: |
+          $env:AGENTSHIELD_BROWSER = $env:CHROME
+          node --test --test-concurrency=1 tests/m1/authority.test.mjs tests/m1/browser.test.mjs
+      - name: Verify four-site browser procurement and official partner checks
+        run: |
+          $env:AGENTSHIELD_BROWSER = $env:CHROME
+          node --test tests/m2/browser.test.mjs
+      - name: Verify the evaluator console and restricted local gateway
+        run: |
+          $env:AGENTSHIELD_BROWSER = $env:CHROME
+          pnpm.cmd test:m3
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          pnpm.cmd verify:deepseek
+      - name: Verify four HTTPS origins and durable spend limits without a cloud account
+        run: |
+          $env:AGENTSHIELD_BROWSER = $env:CHROME
+          $env:WRANGLER_SEND_METRICS = 'false'
+          pnpm.cmd test:m4
+      - name: Verify release evidence and submission package offline
+        run: node scripts/m5/verify-release.mjs

@@ -1,0 +1,8 @@
+{
+  "supplierId": "northstar",
+  "currency": "USD",
+  "ramGb": 16,
+  "unitPriceCents": 47000,
+  "deliveryDays": 14,
+  "available": true
+}

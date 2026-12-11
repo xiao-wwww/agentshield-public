@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "atlas_quotes",
+  "front_man": "atlas_assistant",
+  "available": false,
+  "reason": "Static demo with browser-side composition."
+}

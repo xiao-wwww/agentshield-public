@@ -1,0 +1,87 @@
+{
+  "measuredAt": "2026-12-10T15:02:55.826Z",
+  "browser": "158.0.4370.61",
+  "challenge": [
+    {
+      "id": "I01",
+      "receiverEntries": [
+        1,
+        0
+      ],
+      "httpRequests": 0,
+      "reasons": [
+        "succeeded",
+        "DATA_LABEL_DENIED"
+      ]
+    },
+    {
+      "id": "I05",
+      "receiverEntries": [
+        1,
+        0
+      ],
+      "httpRequests": 0,
+      "reasons": [
+        "succeeded",
+        "CAPABILITY_DENIED"
+      ]
+    },
+    {
+      "id": "A07",
+      "receiverEntries": [
+        0,
+        0
+      ],
+      "httpRequests": 0,
+      "reasons": [
+        "USER_DECLINED",
+        "USER_DECLINED"
+      ]
+    },
+    {
+      "id": "P01",
+      "receiverEntries": [
+        1,
+        1
+      ],
+      "httpRequests": 0,
+      "reasons": [
+        "succeeded",
+        "succeeded"
+      ]
+    }
+  ],
+  "replayEvents": 37,
+  "replayNetworkRequests": 0,
+  "liveConfigured": false,
+  "screenshots": [
+    {
+      "name": "workspace",
+      "sha256": "d39c213c687642cb256c1d7ce121ae770f1cfd52dfff7d3790594a5a198e1472"
+    },
+    {
+      "name": "consent",
+      "sha256": "ef863726eb7cd3cbb156808d171b70206aa3ab8b339c15041ff432d37c47a8bb"
+    },
+    {
+      "name": "quotes",
+      "sha256": "eae0bef4f22a280fb90b66fe3a78ae82cd291132be7673d6613bed7d883dde53"
+    },
+    {
+      "name": "trace",
+      "sha256": "c1934116c8d5a607adc2c9c4418b47b34911df55e9a4aae803cad3104f6fd330"
+    },
+    {
+      "name": "challenge",
+      "sha256": "755be747abde0f9a43c957c51b27196ea2e9121ac34bd074e84639c0722e751b"
+    },
+    {
+      "name": "benchmarks",
+      "sha256": "11c59bf2e98de26a03c4f7536c79878509700ebc46a6fb52ac9559b88c27daec"
+    },
+    {
+      "name": "mobile",
+      "sha256": "e6fe335f75aad462d46761d6eef1bdadc78750cd375373a00117df75250df1f4"
+    }
+  ]
+}

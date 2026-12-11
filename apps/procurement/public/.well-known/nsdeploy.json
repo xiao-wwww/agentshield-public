@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "procurement",
+      "front_man": "procurement_coordinator",
+      "aliases": [
+        "procurement",
+        "procurement_coordinator"
+      ],
+      "url": "procurement"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

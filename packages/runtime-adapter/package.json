@@ -1,0 +1,22 @@
+{
+  "name": "@agentshield/runtime-adapter",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/index.ts",
+    "./built": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./public-read": {
+      "types": "./dist/public-read.d.ts",
+      "import": "./dist/public-read.js"
+    }
+  },
+  "dependencies": {
+    "@agentshield/shield-core": "workspace:*",
+    "zod": "4.6.7"
+  }
+}

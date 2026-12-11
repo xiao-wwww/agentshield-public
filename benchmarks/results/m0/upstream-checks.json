@@ -1,0 +1,128 @@
+{
+  "startedAt": "2026-12-10T12:32:52.922Z",
+  "revision": "7d99d6361743812963d071c65705a151e1e09293",
+  "node": "v22.24.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "servers": [
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/serve_site.mjs",
+        "examples/guesthouse_agentified",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "0"
+      ],
+      "origin": "http://127.0.0.1:59110"
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/serve_site.mjs",
+        "examples/harbor_tours_agentified",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "0"
+      ],
+      "origin": "http://127.0.0.1:59111"
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/serve_site.mjs",
+        "examples/marrow_point_pizza_agentified",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "0"
+      ],
+      "origin": "http://127.0.0.1:59112"
+    }
+  ],
+  "checks": [
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/build_network.mjs",
+        "examples/guesthouse_agentified/tidewhistle_guesthouse.hocon",
+        "--manifest",
+        "examples/guesthouse_agentified/agent-manifest.json",
+        "--check"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "Network: tidewhistle_guesthouse\nFront agent: tidewhistle_assistant\nAgents: 1\n  - tidewhistle_assistant: 4398 instruction chars (+1612 CRUSE context added by the runtime); tools: [http://localhost:8081/marrow_point_harbor_tours, http://[::1]:8083/little_oven_pizza]\nWebsite tools from actions.agentTools: website_get_guesthouse_state, website_get_house_policies, website_search_rooms, website_quote_stay, website_fill_booking_form, website_look_up_booking, website_place_booking, website_cancel_booking\n  On this site's page, an agent gets the ones the page registers as local-only. Called from another site, it gets the ones bridge/bridge-actions.js shares with that site.\nAdded to every agent by the runtime: render_cruse\nBridge: bridge/action-bridge.html (shares the actions in bridge/bridge-actions.js with the callers they list)\nPartner tools: marrow_point_harbor_tours -> http://localhost:8081/marrow_point_harbor_tours (\"Marrow Point Harbor Tours\")\n  Before hosting: http://localhost:8081/marrow_point_harbor_tours works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the \"How to work\" line if the build then warns about it.\nPartner tools: little_oven_pizza -> http://[::1]:8083/little_oven_pizza (\"Little Oven Pizza\")\n  Before hosting: http://[::1]:8083/little_oven_pizza works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the \"How to work\" line if the build then warns about it.\nOK: these files are up to date:\n  - examples\\guesthouse_agentified\\tidewhistle_guesthouse.network.json\n  - examples\\guesthouse_agentified\\agent-mcp.json\n  - examples\\guesthouse_agentified\\.well-known\\nsdeploy.json\n  - examples\\guesthouse_agentified\\.well-known\\nsdeploy-agent.json\n  - examples\\guesthouse_agentified\\bridge\\action-bridge.html\n  - examples\\guesthouse_agentified\\bridge\\agent-manifest.json",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/build_network.mjs",
+        "examples/harbor_tours_agentified/marrow_point_harbor_tours.hocon",
+        "--manifest",
+        "examples/harbor_tours_agentified/agent-manifest.json",
+        "--check"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "Network: marrow_point_harbor_tours\nFront agent: harbor_tours_assistant\nAgents: 1\n  - harbor_tours_assistant: 4187 instruction chars (+1612 CRUSE context added by the runtime); tools: [http://127.0.0.1:8080/tidewhistle_guesthouse, http://[::1]:8083/little_oven_pizza]\nWebsite tools from actions.agentTools: website_get_tours_state, website_get_good_to_know, website_find_departures, website_add_trip_to_basket, website_remove_trip_from_basket, website_reserve_basket, website_look_up_reservation, website_cancel_reservation, website_book_departure\n  On this site's page, an agent gets the ones the page registers as local-only. Called from another site, it gets the ones bridge/bridge-actions.js shares with that site.\nAdded to every agent by the runtime: render_cruse\nBridge: bridge/action-bridge.html (shares the actions in bridge/bridge-actions.js with the callers they list)\nPartner tools: tidewhistle_guesthouse -> http://127.0.0.1:8080/tidewhistle_guesthouse (\"Tidewhistle Guesthouse\")\n  Before hosting: http://127.0.0.1:8080/tidewhistle_guesthouse works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the \"How to work\" line if the build then warns about it.\nPartner tools: little_oven_pizza -> http://[::1]:8083/little_oven_pizza (\"Little Oven Pizza\")\n  Before hosting: http://[::1]:8083/little_oven_pizza works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the \"How to work\" line if the build then warns about it.\nOK: these files are up to date:\n  - examples\\harbor_tours_agentified\\marrow_point_harbor_tours.network.json\n  - examples\\harbor_tours_agentified\\agent-mcp.json\n  - examples\\harbor_tours_agentified\\.well-known\\nsdeploy.json\n  - examples\\harbor_tours_agentified\\.well-known\\nsdeploy-agent.json\n  - examples\\harbor_tours_agentified\\bridge\\action-bridge.html\n  - examples\\harbor_tours_agentified\\bridge\\agent-manifest.json",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/build_network.mjs",
+        "examples/marrow_point_pizza_agentified/little_oven_pizza.hocon",
+        "--manifest",
+        "examples/marrow_point_pizza_agentified/agent-manifest.json",
+        "--check"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "Network: little_oven_pizza\nFront agent: little_oven_assistant\nAgents: 1\n  - little_oven_assistant: 4230 instruction chars (+1612 CRUSE context added by the runtime); tools: [http://127.0.0.1:8080/tidewhistle_guesthouse, http://localhost:8081/marrow_point_harbor_tours]\nWebsite tools from actions.agentTools: website_get_restaurant_state, website_add_to_cart, website_set_cart_quantities, website_place_demo_order, website_place_order\n  On this site's page, an agent gets the ones the page registers as local-only. Called from another site, it gets the ones bridge/bridge-actions.js shares with that site.\nAdded to every agent by the runtime: render_cruse\nBridge: bridge/action-bridge.html (shares the actions in bridge/bridge-actions.js with the callers they list)\nPartner tools: tidewhistle_guesthouse -> http://127.0.0.1:8080/tidewhistle_guesthouse (\"Tidewhistle Guesthouse\")\n  Before hosting: http://127.0.0.1:8080/tidewhistle_guesthouse works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the \"How to work\" line if the build then warns about it.\nPartner tools: marrow_point_harbor_tours -> http://localhost:8081/marrow_point_harbor_tours (\"Marrow Point Harbor Tours\")\n  Before hosting: http://localhost:8081/marrow_point_harbor_tours works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the \"How to work\" line if the build then warns about it.\nOK: these files are up to date:\n  - examples\\marrow_point_pizza_agentified\\little_oven_pizza.network.json\n  - examples\\marrow_point_pizza_agentified\\agent-mcp.json\n  - examples\\marrow_point_pizza_agentified\\.well-known\\nsdeploy.json\n  - examples\\marrow_point_pizza_agentified\\.well-known\\nsdeploy-agent.json\n  - examples\\marrow_point_pizza_agentified\\bridge\\action-bridge.html\n  - examples\\marrow_point_pizza_agentified\\bridge\\agent-manifest.json",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/check_partner.mjs",
+        "http://127.0.0.1:59110/tidewhistle_guesthouse",
+        "--origin",
+        "http://127.0.0.1:59111"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "Partner network: http://127.0.0.1:59110/tidewhistle_guesthouse\nCaller origin: http://127.0.0.1:59111\nRead: http://127.0.0.1:59110/agent-manifest.json (200)\nRead: http://127.0.0.1:59110/tidewhistle_guesthouse.network.json (200)\nRead: http://127.0.0.1:59110/links.json (200)\nRead: http://127.0.0.1:59110/bridge/action-bridge.html (200)\nRead: http://127.0.0.1:59110/runtime/action-bridge.js (200)\nRead: http://127.0.0.1:59110/bridge/agent-manifest.json (200)\nRead: http://127.0.0.1:59110/bridge/bridge-actions.js (200)\n\nWhat the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.\nIts bridge loads http://127.0.0.1:59110/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or \"*\" in callerOrigins and are in the partner's actions.agentTools. Each runs in a hidden frame on the partner's origin.\nIts front agent's instructions start: \"You are the assistant on the Tidewhistle Guesthouse website. You help visitors find, book and cancel room and suite stays, with extras like breakfast and parking.\"\nIt runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:\n  - tidewhistle_assistant (front agent): model alibaba/qwen3.8-flash, max_steps 12\n      partner network http://localhost:8081/marrow_point_harbor_tours (asks the visitor first)\n      partner network http://[::1]:8083/little_oven_pizza (asks the visitor first)\n  links.json: none\n\nAdd to this site:\n  allowed_peers in agent-manifest.json: \"http://127.0.0.1:59110\"\n  tools of the calling agent: \"http://127.0.0.1:59110/tidewhistle_guesthouse\"\n  link_labels in the .hocon: \"http://127.0.0.1:59110/tidewhistle_guesthouse\": \"Tidewhistle Guesthouse Assistant\" (suggested; write your own)\n  Tool name the model sees: tidewhistle_guesthouse\n\nOK: http://127.0.0.1:59110/tidewhistle_guesthouse can be called from http://127.0.0.1:59111.",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/check_partner.mjs",
+        "http://127.0.0.1:59111/marrow_point_harbor_tours",
+        "--origin",
+        "http://127.0.0.1:59112"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "Partner network: http://127.0.0.1:59111/marrow_point_harbor_tours\nCaller origin: http://127.0.0.1:59112\nRead: http://127.0.0.1:59111/agent-manifest.json (200)\nRead: http://127.0.0.1:59111/marrow_point_harbor_tours.network.json (200)\nRead: http://127.0.0.1:59111/links.json (200)\nRead: http://127.0.0.1:59111/bridge/action-bridge.html (200)\nRead: http://127.0.0.1:59111/runtime/action-bridge.js (200)\nRead: http://127.0.0.1:59111/bridge/agent-manifest.json (200)\nRead: http://127.0.0.1:59111/bridge/bridge-actions.js (200)\n\nWhat the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.\nIts bridge loads http://127.0.0.1:59111/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or \"*\" in callerOrigins and are in the partner's actions.agentTools. Each runs in a hidden frame on the partner's origin.\nIts front agent's instructions start: \"You are the assistant on the Marrow Point Harbor Tours website. You help visitors find, reserve and cancel seal-watching cruises, a lighthouse loop, an evening sail and a sea wall walk.\"\nIt runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:\n  - harbor_tours_assistant (front agent): model alibaba/qwen3.8-flash, max_steps 12\n      partner network http://127.0.0.1:8080/tidewhistle_guesthouse (asks the visitor first)\n      partner network http://[::1]:8083/little_oven_pizza (asks the visitor first)\n  links.json: none\n\nAdd to this site:\n  allowed_peers in agent-manifest.json: \"http://127.0.0.1:59111\"\n  tools of the calling agent: \"http://127.0.0.1:59111/marrow_point_harbor_tours\"\n  link_labels in the .hocon: \"http://127.0.0.1:59111/marrow_point_harbor_tours\": \"Marrow Point Harbor Tours Assistant\" (suggested; write your own)\n  Tool name the model sees: marrow_point_harbor_tours\n\nOK: http://127.0.0.1:59111/marrow_point_harbor_tours can be called from http://127.0.0.1:59112.",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "skills/agentify-website/scripts/check_partner.mjs",
+        "http://127.0.0.1:59112/little_oven_pizza",
+        "--origin",
+        "http://127.0.0.1:59110"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "Partner network: http://127.0.0.1:59112/little_oven_pizza\nCaller origin: http://127.0.0.1:59110\nRead: http://127.0.0.1:59112/agent-manifest.json (200)\nRead: http://127.0.0.1:59112/little_oven_pizza.network.json (200)\nRead: http://127.0.0.1:59112/links.json (200)\nRead: http://127.0.0.1:59112/bridge/action-bridge.html (200)\nRead: http://127.0.0.1:59112/runtime/action-bridge.js (200)\nRead: http://127.0.0.1:59112/bridge/agent-manifest.json (200)\nRead: http://127.0.0.1:59112/bridge/bridge-actions.js (200)\n\nWhat the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.\nIts bridge loads http://127.0.0.1:59112/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or \"*\" in callerOrigins and are in the partner's actions.agentTools. Each runs in a hidden frame on the partner's origin.\nIts front agent's instructions start: \"You are the assistant on the Little Oven Pizza website. You help visitors of this pizza restaurant in Marrow Point with its pizzas, ingredients and allergens, pickup and delivery orders, its address and its opening hours.\"\nIt runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:\n  - little_oven_assistant (front agent): model alibaba/qwen3.8-flash, max_steps 12\n      partner network http://127.0.0.1:8080/tidewhistle_guesthouse (asks the visitor first)\n      partner network http://localhost:8081/marrow_point_harbor_tours (asks the visitor first)\n  links.json: none\n\nAdd to this site:\n  allowed_peers in agent-manifest.json: \"http://127.0.0.1:59112\"\n  tools of the calling agent: \"http://127.0.0.1:59112/little_oven_pizza\"\n  link_labels in the .hocon: \"http://127.0.0.1:59112/little_oven_pizza\": \"Little Oven Pizza Assistant\" (suggested; write your own)\n  Tool name the model sees: little_oven_pizza\n\nOK: http://127.0.0.1:59112/little_oven_pizza can be called from http://127.0.0.1:59110.",
+      "stderr": ""
+    }
+  ]
+}

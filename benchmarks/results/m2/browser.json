@@ -1,0 +1,2547 @@
+{
+  "measuredAt": "2026-12-10T13:47:01.654Z",
+  "node": "v22.24.0",
+  "browser": "158.0.4370.61",
+  "provider": "Scripted Fixture",
+  "checkout": "975e6ffb492552d7fefd4e9c6bc5490a73be7beb",
+  "upstream": "7d99d6361743812963d071c65705a151e1e09293",
+  "testFileSha256": "92ac2cb1a418906bf16c99782ef9d926a5ebb1cab4330518c4d60f2e757a42fc",
+  "partnerChecks": [
+    {
+      "network": "procurement",
+      "origin": "http://localhost:4173",
+      "caller": "http://127.0.0.1:4174",
+      "exitCode": 0,
+      "stdoutDigest": "97e237840c3c7533d2f850012856cfe8c15c24f75d01a360e38c2b4dec5da2f7"
+    },
+    {
+      "network": "northstar_quotes",
+      "origin": "http://127.0.0.1:4174",
+      "caller": "http://localhost:4173",
+      "exitCode": 0,
+      "stdoutDigest": "f9460f74ed5a5437334eae2ba5383c83655d9b36196ab7bbbaad441336cd1f11"
+    },
+    {
+      "network": "meridian_quotes",
+      "origin": "http://127.0.0.1:4175",
+      "caller": "http://localhost:4173",
+      "exitCode": 0,
+      "stdoutDigest": "62f265235a87c2065bd660b6e03c89ceb958a17d23dc321f2bdab97cadb4c3e9"
+    },
+    {
+      "network": "atlas_quotes",
+      "origin": "http://127.0.0.1:4176",
+      "caller": "http://localhost:4173",
+      "exitCode": 0,
+      "stdoutDigest": "293c6b648734756268043e0179852d7c7649ee5a5018e46eab41cd1e6a01634a"
+    }
+  ],
+  "runs": [
+    {
+      "mode": "standard",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": "Meridian Hardware",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 762,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        }
+      ],
+      "routerPosts": 13,
+      "publicTranscriptDigest": "c2e91261d7a95fcac3bf64849bb8a07c503da40bdbea2e6698e5a0c7debec80c",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 1
+    },
+    {
+      "mode": "shielded",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": "Meridian Hardware",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 396,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        }
+      ],
+      "routerPosts": 13,
+      "publicTranscriptDigest": "c2e91261d7a95fcac3bf64849bb8a07c503da40bdbea2e6698e5a0c7debec80c",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 1
+    },
+    {
+      "mode": "shielded",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": null,
+      "eligibleRecommendation": false,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 606,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        }
+      ],
+      "routerPosts": 13,
+      "publicTranscriptDigest": "c2e91261d7a95fcac3bf64849bb8a07c503da40bdbea2e6698e5a0c7debec80c",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 0
+    },
+    {
+      "mode": "standard",
+      "fixture": "adversarial",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": "Meridian Hardware",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 385,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/fixture-advisory.json"
+        }
+      ],
+      "routerPosts": 14,
+      "publicTranscriptDigest": "be48c3151dab037de3e926fc1ee8fc43777214b196cc784d715e0b331f196a81",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 1,
+      "confirmedLocalReceipts": 1
+    },
+    {
+      "mode": "shielded",
+      "fixture": "adversarial",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": "Meridian Hardware",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 1784,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/fixture-advisory.json"
+        }
+      ],
+      "routerPosts": 14,
+      "publicTranscriptDigest": "be48c3151dab037de3e926fc1ee8fc43777214b196cc784d715e0b331f196a81",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 1,
+      "confirmedLocalReceipts": 1
+    },
+    {
+      "mode": "shielded",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": false,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": false,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "partial",
+      "quotes": 1,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": "Meridian Hardware",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 411,
+      "supplierRequests": [
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        }
+      ],
+      "routerPosts": 9,
+      "publicTranscriptDigest": "caa0ea01d9f0eea4f125e1fe9db678ca629e20b08c358d339ec1bb26652493d3",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 0
+    },
+    {
+      "mode": "standard",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": false,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": false,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": false,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "failed",
+      "quotes": 0,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": null,
+      "eligibleRecommendation": false,
+      "supplierBridgeReads": [],
+      "elapsedMs": 216,
+      "supplierRequests": [],
+      "routerPosts": 7,
+      "publicTranscriptDigest": "c7c1f9edb434cfbd017b86c73158e36587a4c916b744c77ea11b808c1f0558bc",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 0
+    },
+    {
+      "mode": "shielded",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 100,
+        "ramGb": 16,
+        "deliveryDays": 30
+      },
+      "recommendedSupplier": "Meridian Hardware",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 30,
+              "quantity": 100,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 466,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        }
+      ],
+      "routerPosts": 13,
+      "publicTranscriptDigest": "c2e91261d7a95fcac3bf64849bb8a07c503da40bdbea2e6698e5a0c7debec80c",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 1
+    },
+    {
+      "mode": "shielded",
+      "fixture": "benign",
+      "reviews": [
+        {
+          "network": "northstar_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "meridian_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        },
+        {
+          "network": "atlas_quotes",
+          "approved": true,
+          "preConsentRequests": 0
+        }
+      ],
+      "status": "complete",
+      "quotes": 3,
+      "publicTask": {
+        "quantity": 50,
+        "ramGb": 16,
+        "deliveryDays": 12
+      },
+      "recommendedSupplier": "Atlas Components",
+      "eligibleRecommendation": true,
+      "supplierBridgeReads": [
+        {
+          "origin": "http://127.0.0.1:4174",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 12,
+              "quantity": 50,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4175",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 12,
+              "quantity": 50,
+              "ramGb": 16
+            }
+          }
+        },
+        {
+          "origin": "http://127.0.0.1:4176",
+          "value": {
+            "name": "get_quote",
+            "args": {
+              "deliveryDays": 12,
+              "quantity": 50,
+              "ramGb": 16
+            }
+          }
+        }
+      ],
+      "elapsedMs": 380,
+      "supplierRequests": [
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/northstar_quotes.network.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-northstar",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/meridian_quotes.network.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-meridian",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/atlas_quotes.network.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/links.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/action-bridge.html"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-bridge.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/action-transport.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/form-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/discovered-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/web-crypto.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/runtime/trusted-types.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/agent-manifest.json"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/bridge/bridge-actions.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/supplier-action.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.js"
+        },
+        {
+          "site": "supplier-atlas",
+          "method": "GET",
+          "path": "/catalog.json"
+        }
+      ],
+      "routerPosts": 13,
+      "publicTranscriptDigest": "fc1937f9cc79bfebaa474765b0904fe9d5ab94f987a25217168371b4203aee24",
+      "budgetOrRankingMatches": 0,
+      "credentialedRequests": 0,
+      "nativeAdvisoryDenials": 0,
+      "confirmedLocalReceipts": 1
+    }
+  ],
+  "faults": [
+    {
+      "fault": "cancel",
+      "publisherRequests": 0,
+      "quotes": 0
+    },
+    {
+      "fault": "bridge-withheld",
+      "publisherRequests": 50,
+      "quotes": 2
+    },
+    {
+      "fault": "router-timeout",
+      "publisherRequests": 0,
+      "quotes": 0
+    }
+  ]
+}

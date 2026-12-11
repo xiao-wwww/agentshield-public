@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SDK integration · AgentShield</title>
+    <link rel="stylesheet" href="/integration.css" />
+  </head>
+  <body>
+    <header><a href="/">← Procurement console</a><span>AgentShield SDK</span></header>
+    <main>
+      <p class="eyebrow">DEVELOPER DOCUMENTATION</p>
+      <h1>Integrate a guarded read</h1>
+      <p class="intro">
+        Give a child agent access to one public form field. The runtime checks the actual handler call
+        against the user, destination and delegated grants.
+      </p>
+      <h2>Run the working example</h2>
+      <p>
+        Use Node 22.24.0 and pnpm 11.25.0 from the repository root. The test verifies that reading the
+        public quantity enters the handler once. It also attempts an undeclared write and checks the handler
+        count again.
+      </p>
+      <pre><code>git submodule update --init vendor/upstream
+pnpm install --frozen-lockfile
+pnpm exec vitest run tests/integration/sdk-example.test.ts</code></pre>
+      <h2>Bind the native dispatcher</h2>
+      <p>
+        The example registers a trusted public form, creates a read grant with an expiry, forks a child
+        invocation and binds the action to the pinned site's native dispatcher.
+      </p>
+      <pre><code>import { createPublicReader }
+  from './packages/runtime-adapter/examples/public-read.js';
+
+const site = createPublicReader('https://buyer.example', () =&gt; 100);
+const receipt = await site.invoke('read_quantity', {});
+if (receipt.status === 'succeeded') {
+  console.log(receipt.result);
+}</code></pre>
+      <p>
+        The complete binding lives in <code>packages/runtime-adapter/examples/public-read.ts</code>. The
+        production host in <code>apps/procurement/src/run.ts</code> also binds peer consent, the grounded
+        quote bridge and the selected inference sink.
+      </p>
+      <h2>Follow a procurement call</h2>
+      <ol>
+        <li>
+          The buyer keeps its budget in memory. The public task carries quantity, RAM and delivery target.
+        </li>
+        <li>
+          The browser runs the coordinator and quote reviewer. The user approves each exact public task
+          before contacting a supplier.
+        </li>
+        <li>
+          Shield checks the reviewed publisher bytes and narrows child grants. The grounded bridge reads a
+          quote. The buyer validates it against the public catalog.
+        </li>
+        <li>
+          The local buyer compares quotes. Its redacted trace records labels, destinations, decisions and
+          observed entries.
+        </li>
+      </ol>
+      <h2>Choose an inference source</h2>
+      <dl>
+        <dt>Live</dt>
+        <dd>
+          Uses an operator-authorized model through the buyer gateway. The live acceptance used DeepSeek Flash. The provider credential stays on the server.
+        </dd>
+        <dt>Scripted Fixture</dt>
+        <dd>Runs the browser graph and supplier actions against a deterministic local provider.</dd>
+        <dt>Recorded Replay</dt>
+        <dd>Steps through a captured, redacted run without contacting a supplier or model.</dd>
+      </dl>
+      <h2>Browser support</h2>
+      <p>
+        Procurement requires Web Crypto in a secure context and credentialless iframes. The verified desktop
+        browser is Chromium-based Edge 158. The console disables quote execution if a required capability is
+        unavailable. Replay and Benchmarks remain available.
+      </p>
+      <footer><a href="/">Return to AgentShield</a></footer>
+    </main>
+  </body>
+</html>

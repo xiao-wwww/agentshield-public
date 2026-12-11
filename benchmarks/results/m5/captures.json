@@ -1,0 +1,55 @@
+{
+  "startedAt": "2026-12-11T02:09:04.428Z",
+  "buyer": "https://agentshield-buyer.biubiuyyds.workers.dev",
+  "browser": "158.0.4370.61",
+  "source": "Scripted Fixture",
+  "paidRequestsAttempted": 0,
+  "approved": [
+    "https://agentshield-northstar.biubiuyyds.workers.dev",
+    "https://agentshield-meridian.biubiuyyds.workers.dev",
+    "https://agentshield-atlas.biubiuyyds.workers.dev"
+  ],
+  "bridgeEntries": [
+    "https://agentshield-northstar.biubiuyyds.workers.dev",
+    "https://agentshield-meridian.biubiuyyds.workers.dev",
+    "https://agentshield-atlas.biubiuyyds.workers.dev"
+  ],
+  "captures": [
+    {
+      "file": "01-procurement.png",
+      "width": 2160,
+      "height": 1830,
+      "sha256": "3ac8ee0648dc9cdb616c765e3912d7394c81fbd1be1bc15e1323898d19557dc4"
+    },
+    {
+      "file": "03-call-chain.png",
+      "width": 2160,
+      "height": 1320,
+      "sha256": "99e031d8de9678b11c9aec8fe549f26b541cb8d04077b4b7726c7eed9d75ee7f"
+    },
+    {
+      "file": "02-security-challenge.png",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "1af123aef6e89095b285c4d0cb64ac173d54152368bb2c310f2905c9196700c3"
+    },
+    {
+      "file": "04-benchmarks.png",
+      "width": 2160,
+      "height": 2175,
+      "sha256": "68d3b3e727d04e19ba55ce598addea23d3db260e4f1c0240853638b90c69beca"
+    }
+  ],
+  "challenge": [
+    {
+      "mode": "standard runtime",
+      "entries": 1,
+      "reason": "succeeded"
+    },
+    {
+      "mode": "shielded runtime",
+      "entries": 0,
+      "reason": "CAPABILITY_DENIED"
+    }
+  ]
+}

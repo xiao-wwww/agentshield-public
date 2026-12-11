@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "northstar_quotes",
+      "front_man": "northstar_assistant",
+      "aliases": [
+        "northstar_quotes",
+        "northstar_assistant"
+      ],
+      "url": "northstar_quotes"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

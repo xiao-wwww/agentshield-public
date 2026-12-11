@@ -1,0 +1,18 @@
+{
+  "beforeAt": "2026-12-10T17:45:50.557Z",
+  "afterAt": "2026-12-10T17:58:50.529Z",
+  "currency": "CNY",
+  "providerBalanceDebitCny": 0.01,
+  "paidTopUpCoversJudgingAndRemainingDevelopment": true,
+  "judgingSpentCny": 0,
+  "completedLiveRuns": 3,
+  "completedGatewayCalls": 39,
+  "inputTokens": 22233,
+  "outputTokens": 1872,
+  "conservativeMeterCny": 0.03014196,
+  "developmentCapCny": 5,
+  "developmentRemainingCny": 4.96985804,
+  "usageAtOffPeakTariffCny": 0.01507098,
+  "judgingCapCny": 30,
+  "tariff": "DeepSeek Flash; all acceptance calls were off-peak Beijing time. Ledger settles at peak prices."
+}

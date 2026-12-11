@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-10T17:50:50.321Z",
+  "before": {
+    "status": {
+      "provider": "DeepSeek",
+      "model": "deepseek-flash",
+      "configured": true,
+      "pool": "development",
+      "conservativeNanoCny": 10047320,
+      "capNanoCny": 5000000000
+    },
+    "observedAfterMs": 332
+  },
+  "disabled": {
+    "status": {
+      "provider": "DeepSeek",
+      "model": "deepseek-flash",
+      "configured": false,
+      "pool": null,
+      "conservativeNanoCny": 10047320,
+      "capNanoCny": 0
+    },
+    "observedAfterMs": 146
+  },
+  "healthWhileDisabled": {
+    "status": "ok",
+    "storage": "ready",
+    "inferenceCalls": 0
+  },
+  "sessionWhenDisabled": 503,
+  "restored": {
+    "status": {
+      "provider": "DeepSeek",
+      "model": "deepseek-flash",
+      "configured": true,
+      "pool": "development",
+      "conservativeNanoCny": 10047320,
+      "capNanoCny": 5000000000
+    },
+    "observedAfterMs": 344
+  },
+  "passed": true
+}

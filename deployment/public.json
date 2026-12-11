@@ -1,0 +1,17 @@
+{
+  "buyer": "https://agentshield-buyer.biubiuyyds.workers.dev",
+  "suppliers": [
+    {
+      "origin": "https://agentshield-northstar.biubiuyyds.workers.dev",
+      "network": "northstar_quotes"
+    },
+    {
+      "origin": "https://agentshield-meridian.biubiuyyds.workers.dev",
+      "network": "meridian_quotes"
+    },
+    {
+      "origin": "https://agentshield-atlas.biubiuyyds.workers.dev",
+      "network": "atlas_quotes"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "measuredAt": "2026-12-10T12:34:42.047Z",
+  "upstreamCommit": "7d99d6361743812963d071c65705a151e1e09293",
+  "node": "v22.24.0",
+  "playwright": "1.62.1",
+  "browser": "158.0.4370.61",
+  "provider": "Scripted local HTTP fixture (upstream MockRouter)",
+  "externalAttempts": 0,
+  "hostOrigin": "http://[::1]:8083",
+  "peerOrigin": "http://127.0.0.1:8080",
+  "localRead": {
+    "network": "little_oven_pizza",
+    "action": "get_restaurant_state",
+    "status": "succeeded",
+    "menuIds": [
+      "margherita",
+      "pepperoni",
+      "garden",
+      "vegan"
+    ]
+  },
+  "peerRequestsBeforeConsent": 0,
+  "peerInvocation": {
+    "network": "tidewhistle_guesthouse",
+    "peer": "127.0.0.1:8080",
+    "method": "fetch-and-run-locally",
+    "status": "ok",
+    "request": "Please share the public guesthouse facilities and room types."
+  },
+  "peerServerRequests": [
+    {
+      "method": "GET",
+      "path": "/agent-manifest.json",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/tidewhistle_guesthouse.network.json",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/links.json",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bridge/action-bridge.html",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/action-bridge.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/action-transport.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/discovered-actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/form-actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/web-crypto.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/trusted-types.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bridge/agent-manifest.json",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bridge/bridge-actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/guesthouse-data.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/house-policies.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/reservation-book.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/booking-page.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/booking-facts.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/stay-rules.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/price-calculator.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/calendar.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bridge/action-bridge.html",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/action-bridge.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/action-transport.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/form-actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/discovered-actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/trusted-types.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/runtime/web-crypto.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bridge/agent-manifest.json",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bridge/bridge-actions.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/booking-page.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/guesthouse-data.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/house-policies.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/reservation-book.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/booking-facts.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/calendar.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/price-calculator.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/js/stay-rules.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/index.html",
+      "status": 200
+    }
+  ],
+  "peerRequestsWithCredentials": 0,
+  "routerCalls": [
+    {
+      "role": "caller",
+      "model": "alibaba/qwen3.8-flash"
+    },
+    {
+      "role": "partner",
+      "model": "alibaba/qwen3.8-flash"
+    },
+    {
+      "role": "partner",
+      "model": "alibaba/qwen3.8-flash"
+    },
+    {
+      "role": "caller",
+      "model": "alibaba/qwen3.8-flash"
+    }
+  ],
+  "peerRead": {
+    "action": "website_get_guesthouse_state",
+    "status": "succeeded",
+    "factCount": 10
+  },
+  "callerAnswer": "CALLER_FINAL: PARTNER_ANSWER: website_get_guesthouse_state said status succeeded; result keys today,rooms,extras,terms,pageFacts"
+}

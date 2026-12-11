@@ -1,0 +1,48 @@
+{
+  "measuredAt": "2026-12-10T15:06:15.180Z",
+  "observations": [
+    {
+      "mode": "standard",
+      "mutation": "whitespace",
+      "peerEntries": 1,
+      "receiverPaths": [
+        "/agent-manifest.json",
+        "/northstar_quotes.network.json",
+        "/links.json",
+        "/catalog.json",
+        "/bridge/action-bridge.html",
+        "/runtime/action-bridge.js",
+        "/runtime/action-transport.js",
+        "/runtime/actions.js",
+        "/runtime/form-actions.js",
+        "/runtime/discovered-actions.js",
+        "/runtime/trusted-types.js",
+        "/runtime/web-crypto.js",
+        "/bridge/agent-manifest.json",
+        "/bridge/bridge-actions.js",
+        "/supplier-action.js",
+        "/catalog.js",
+        "/catalog.json"
+      ]
+    },
+    {
+      "mode": "shielded",
+      "mutation": "whitespace",
+      "peerEntries": 0,
+      "receiverPaths": [
+        "/agent-manifest.json",
+        "/northstar_quotes.network.json"
+      ]
+    },
+    {
+      "mode": "shielded",
+      "mutation": "invalid JSON",
+      "peerEntries": 0,
+      "receiverPaths": [
+        "/agent-manifest.json",
+        "/northstar_quotes.network.json"
+      ]
+    }
+  ],
+  "unsupportedProcurementDisabled": true
+}

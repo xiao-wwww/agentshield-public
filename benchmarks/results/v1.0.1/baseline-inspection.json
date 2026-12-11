@@ -1,0 +1,125 @@
+{
+  "base": "c9a474ca587c7af7effd0e8e34edbf6b2c95087c",
+  "method": "Read-only Git blob inspection. Each line is the first matching source line, indexed from one.",
+  "findings": [
+    {
+      "id": "F-01",
+      "file": "scripts/build-public.mjs",
+      "blob": "b7f21fcea58dc714865df908bea3ae46626a5ee9",
+      "line": 105,
+      "description": "Buyer build uses the default frame prohibition."
+    },
+    {
+      "id": "F-02",
+      "file": "deployment/budget.mjs",
+      "blob": "0fe44a58a0c26e9801ec9eba50327af012a77ea5",
+      "line": 44,
+      "description": "New-session interface has no reusable cookie argument."
+    },
+    {
+      "id": "F-02",
+      "file": "deployment/budget.mjs",
+      "blob": "0fe44a58a0c26e9801ec9eba50327af012a77ea5",
+      "line": 39,
+      "description": "Address digest takes the full input address."
+    },
+    {
+      "id": "F-03",
+      "file": ".github/workflows/ci.yml",
+      "blob": "c744203ebf06381035389d53884f17da10a7e3ae",
+      "line": 13,
+      "description": "CI schedules the private self-hosted runner."
+    },
+    {
+      "id": "F-04",
+      "file": "packages/runtime-adapter/src/site.ts",
+      "blob": "8ff274bf783f12e57df594891c6f59e457b5035f",
+      "line": 129,
+      "description": "Native dispatch is awaited here."
+    },
+    {
+      "id": "F-04",
+      "file": "packages/runtime-adapter/src/site.ts",
+      "blob": "8ff274bf783f12e57df594891c6f59e457b5035f",
+      "line": 134,
+      "description": "First result-source observation appears here."
+    },
+    {
+      "id": "F-05",
+      "file": "packages/shield-core/src/canonical.ts",
+      "blob": "cfe1879dc49868e4e29ab5e5e913090e51d418c5",
+      "line": 86,
+      "description": "Grant comparison iterates declared constraints."
+    },
+    {
+      "id": "F-06",
+      "file": "apps/procurement/src/sandbox.ts",
+      "blob": "a4fd9c4afeeef817064fc81c9695087e3d732ef0",
+      "line": 70,
+      "description": "External advisory is projected to a typed capability."
+    },
+    {
+      "id": "F-07",
+      "file": "services/inference-gateway/profile.mjs",
+      "blob": "ba7703be8e94f69e6286aa128d314703914bbb38",
+      "line": 100,
+      "description": "Production prepends the profile and appends a separate role instruction."
+    },
+    {
+      "id": "F-07",
+      "file": "scripts/build-public.mjs",
+      "blob": "b7f21fcea58dc714865df908bea3ae46626a5ee9",
+      "line": 114,
+      "description": "Discovery shares buyer-only supplier CORS."
+    },
+    {
+      "id": "F-08",
+      "file": "benchmarks/results/m2/paired.json",
+      "blob": "23ee2364641c21d284c982a249b148cca637dcda",
+      "line": 10,
+      "description": "Historical run corpus is present for the independent case-level recount."
+    },
+    {
+      "id": "F-09",
+      "file": "scripts/bench-guard.mjs",
+      "blob": "7bd00fe085f5c07ee7aaa75863f66f77dc6e4d94",
+      "line": 65,
+      "description": "Original guard timer reads the browser clock within each trial."
+    },
+    {
+      "id": "F-10",
+      "file": "packages/shield-core/src/monitor.ts",
+      "blob": "584c374d6696b991b4b78ca6084ef3f78ce47df9",
+      "line": 246,
+      "description": "Audit event identifiers and storage grow with the array."
+    },
+    {
+      "id": "F-10",
+      "file": "packages/runtime-adapter/src/site.ts",
+      "blob": "8ff274bf783f12e57df594891c6f59e457b5035f",
+      "line": 117,
+      "description": "Site confirmation uses wall-clock expiry."
+    },
+    {
+      "id": "F-11",
+      "file": "packages/runtime-adapter/package.json",
+      "blob": "c5d5488df7a0f4a5c002e14bd0eee8df2dd75c46",
+      "line": 7,
+      "description": "Default adapter export points to the TypeScript source."
+    },
+    {
+      "id": "F-12",
+      "file": "apps/procurement/src/main.tsx",
+      "blob": "093cff32afb87033a5a055d2327966407a858d4b",
+      "line": 79,
+      "description": "Full procurement compatibility gate checks credentialless frames."
+    },
+    {
+      "id": "F-13",
+      "file": "packages/runtime-adapter/src/agents.ts",
+      "blob": "980a8dc3ff9b0a88b5b5f0a91f38b7792fe3c955",
+      "line": 288,
+      "description": "The native runner receives a six-step cap."
+    }
+  ]
+}

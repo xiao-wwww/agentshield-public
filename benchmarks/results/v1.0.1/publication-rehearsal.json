@@ -1,0 +1,36 @@
+{
+    "observedAt":  "2026-12-11T04:43:58.1997197Z",
+    "attribution":  [
+                        {
+                            "sha":  "d5618a8ef8dd631981cd294e61ea852c2b84a9fb",
+                            "githubAuthorIsRepositoryOwner":  true,
+                            "githubCommitterIsWebFlow":  true,
+                            "authorAddressUsesGitHubNoreply":  false
+                        },
+                        {
+                            "sha":  "c8931bf50ebecc36794dcfa84015308c70abdf25",
+                            "githubAuthorIsRepositoryOwner":  true,
+                            "githubCommitterIsWebFlow":  true,
+                            "authorAddressUsesGitHubNoreply":  false
+                        },
+                        {
+                            "sha":  "c9a474ca587c7af7effd0e8e34edbf6b2c95087c",
+                            "githubAuthorIsRepositoryOwner":  true,
+                            "githubCommitterIsWebFlow":  true,
+                            "authorAddressUsesGitHubNoreply":  false
+                        }
+                    ],
+    "mailboxControl":  "unverified",
+    "mailboxPublicationConsent":  "pending",
+    "publicSnapshot":  {
+                           "source":  "423abadda66b354c4384b8bb56efcd488aaa4763",
+                           "files":  247,
+                           "upstream":  "7d99d6361743812963d071c65705a151e1e09293",
+                           "remotes":  0,
+                           "commitsCreated":  0,
+                           "runner":  "windows-2022",
+                           "stagedTreeScan":  "passed",
+                           "offlineReleaseVerification":  "passed"
+                       },
+    "publicHostedRun":  "pending authorized publication"
+}

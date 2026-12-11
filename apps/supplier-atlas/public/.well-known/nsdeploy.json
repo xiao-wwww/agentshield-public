@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "atlas_quotes",
+      "front_man": "atlas_assistant",
+      "aliases": [
+        "atlas_quotes",
+        "atlas_assistant"
+      ],
+      "url": "atlas_quotes"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

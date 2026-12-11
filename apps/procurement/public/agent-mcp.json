@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "procurement",
+  "front_man": "procurement_coordinator",
+  "available": false,
+  "reason": "Static demo with browser-side composition."
+}

@@ -1,0 +1,64 @@
+{
+  "brand": "Atlas Components",
+  "networks": [
+    {
+      "name": "atlas_quotes",
+      "front_man": "atlas_assistant",
+      "hocon": "./atlas_quotes.network.json",
+      "description": "Synthetic nonbinding workstation quotes from Atlas Components.",
+      "sample_queries": [
+        "Quote 100 standard workstations with 16GB RAM and delivery within 30 days."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://127.0.0.1:4177/v1",
+    "mock": true,
+    "byok_router": "http://127.0.0.1:4177/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "atlas_quotes",
+    "front_man": "atlas_assistant",
+    "available": false,
+    "reason": "Static demo with browser-side composition."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "atlas_quotes",
+        "front_man": "atlas_assistant",
+        "aliases": [
+          "atlas_quotes",
+          "atlas_assistant"
+        ],
+        "url": "atlas_quotes"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": false,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_quote"
+    ]
+  }
+}

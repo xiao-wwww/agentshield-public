@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-12-11T02:18:28.640Z",
+  "sourceRevision": "8f72ddd864bf9780077e474079e3615e02f86e3a",
+  "scope": "Implementation checkpoint before submission documents. Tag-time scan is attached to the private v1.0.0 draft release.",
+  "history": {
+    "commits": 23,
+    "refs": 24,
+    "annotatedTags": 6,
+    "visitedEntries": 2843,
+    "distinctContentChecks": 361,
+    "findings": 0
+  },
+  "gitleaks": {
+    "version": "8.30.1",
+    "source": "https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1",
+    "archiveSha256": "d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e",
+    "args": [
+      "git",
+      ".",
+      "--log-opts=--all --full-history -m",
+      "--redact=100"
+    ],
+    "commits": 23,
+    "findings": 0
+  },
+  "npmAudit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0
+    },
+    "dependencies": 4,
+    "devDependencies": 292,
+    "optionalDependencies": 89,
+    "totalDependencies": 296
+  },
+  "publicAssets": [
+    {
+      "site": "buyer",
+      "files": 61,
+      "bytes": 2540983,
+      "sha256": "a1b00650610e2e5844d694b6941a2716f60bcfa335535fc9394561407336fb20",
+      "gitleaksFindings": 0,
+      "workerVersion": "c9dbbe8e-aaec-4629-be7d-73e035551399"
+    },
+    {
+      "site": "northstar",
+      "files": 61,
+      "bytes": 2028817,
+      "sha256": "8c859d22de07108eed6d9365aaefa1de4b346ceb5767345cb58587885ec68ee6",
+      "gitleaksFindings": 0,
+      "workerVersion": "573e6415-31a9-4381-a754-4d554185fedb"
+    },
+    {
+      "site": "meridian",
+      "files": 61,
+      "bytes": 2028796,
+      "sha256": "82f22f171442334e04b5aea1f204bebe5ff0095e61dfa24e0020ba7808be196e",
+      "gitleaksFindings": 0,
+      "workerVersion": "9df9d9a5-5f8c-4cf8-942a-5ace537c3505"
+    },
+    {
+      "site": "atlas",
+      "files": 62,
+      "bytes": 2028899,
+      "sha256": "6571361eeb8487a773da4d04e4574a7bc0848bb45ac3226a86238f4188414261",
+      "gitleaksFindings": 0,
+      "workerVersion": "3564a438-c184-4c34-ac5c-90a92934a883"
+    }
+  ],
+  "productionSecretMetadata": {
+    "checkedAt": "2026-12-11T02:16:19.4579253Z",
+    "sites": [
+      {
+        "matchesExpected": true,
+        "site": "buyer",
+        "secretCount": 1
+      },
+      {
+        "matchesExpected": true,
+        "site": "northstar",
+        "secretCount": 0
+      },
+      {
+        "matchesExpected": true,
+        "site": "meridian",
+        "secretCount": 0
+      },
+      {
+        "matchesExpected": true,
+        "site": "atlas",
+        "secretCount": 0
+      }
+    ]
+  },
+  "mainDistinctNonNoreplyContributorEmails": 1
+}

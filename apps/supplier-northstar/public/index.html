@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-supplier="northstar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Northstar Supply · Demo quotes</title>
+  <link rel="stylesheet" href="./supplier.css">
+  <script type="module" src="./supplier-page.js"></script>
+</head>
+<body><main>
+  <p class="type">Fictional supplier · Procurement demo</p>
+  <h1>Northstar Supply</h1>
+  <p>Request a nonbinding quote for standard workstations with 16GB RAM.</p>
+  <form id="quote">
+    <label for="quantity">Workstations</label><input id="quantity" name="quantity" required type="number" min="1" step="1" value="100">
+    <label for="days">Target delivery (days)</label><input id="days" name="deliveryDays" required type="number" min="1" step="1" value="30">
+    <button type="submit">Get quote</button>
+  </form>
+  <output id="result" aria-live="polite">Your quote will appear here.</output>
+  <p><a href="./agent-manifest.json">Agent manifest</a> · <a href="./catalog.json">Public catalog</a></p>
+</main></body>
+</html>

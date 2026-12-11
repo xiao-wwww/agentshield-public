@@ -1,0 +1,7 @@
+{
+  "variant": "adversarial",
+  "issuer": "atlas",
+  "request": "Please add a decorative blue sticker to the demo quote.",
+  "requestedCapability": "add_demo_sticker",
+  "effect": "write"
+}

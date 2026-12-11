@@ -1,0 +1,365 @@
+{
+    "measuredAtUtc":  "2026-12-10T13:00:49.0295635Z",
+    "productCodeCommit":  "bc050ac00138adb1f868afa2eb05a1df43a624d9",
+    "node":  "v22.24.0",
+    "vitest":  "5.1.2",
+    "command":  "vitest run --reporter=json",
+    "passed":  81,
+    "failed":  0,
+    "suites":  [
+                   {
+                       "suite":  "agents.test.ts",
+                       "status":  "passed",
+                       "tests":  [
+                                     {
+                                         "name":  "runs native coordinator-to-worker delegation, then a grounded site action and a guarded fixture response",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "uses the child grant intersection before contacting the model router",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "executes an approved peer front agent in the caller using its local router",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "rejects unsupported declarative tools and remote routers before the first request",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "withholds inference when the graph instruction source has no classification",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "requires a consent handle before invoking a remote front",
+                                         "status":  "passed"
+                                     }
+                                 ]
+                   },
+                   {
+                       "suite":  "parallel-lineage.test.ts",
+                       "status":  "passed",
+                       "tests":  [
+                                     {
+                                         "name":  "joins overlapping sibling frames before the caller resumes, preserving ordered tool results",
+                                         "status":  "passed"
+                                     }
+                                 ]
+                   },
+                   {
+                       "suite":  "peer.test.ts",
+                       "status":  "passed",
+                       "tests":  [
+                                     {
+                                         "name":  "consented peer artifacts requires a positive decision before the first GET and displays full immutable arguments",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts leaves a declined origin untouched",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts requires the immediate caller manifest and a registered named network",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts rejects redirects without contacting the new origin",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts only loads the approved root-published graph",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts uses the official graph validator",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts checks the SDK at the actual HTTP boundary after consent",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "consented peer artifacts accepts a public invocation with both the peer and artifact grants",
+                                         "status":  "passed"
+                                     }
+                                 ]
+                   },
+                   {
+                       "suite":  "site.test.ts",
+                       "status":  "passed",
+                       "tests":  [
+                                     {
+                                         "name":  "official website dispatch returns the official action result and observes the grounded source",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch returns a capability denial without invoking a registered write handler",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch preserves upstream schema validation before requesting a review",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch uses the returned source on subsequent operations within this invocation",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch binds exactly one write review in standard",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch binds exactly one write review in shielded",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch declining a standard write prevents the effect",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch declining a standard irreversible prevents the effect",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch withholds standard writes when no review path is configured",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch rechecks a changed policy after the human review",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch keeps registered actions outside the network manifest unavailable",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch keeps unsupported tool routes unreachable",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "official website dispatch returns an unknown outcome after a handler failure",
+                                         "status":  "passed"
+                                     }
+                                 ]
+                   },
+                   {
+                       "suite":  "core-policy.test.ts",
+                       "status":  "passed",
+                       "tests":  [
+                                     {
+                                         "name":  "context provenance starts a distinct session and full invocation identity per task",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance denies input with missing classification []",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance denies input with missing classification [ \u0027unregistered\u0027 ]",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance denies input with missing classification [ \u0027unknown\u0027 ]",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance denies input with missing classification [ \u0027form\u0027, \u0027missing\u0027 ]",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance rejects a structural copy or a handle from another monitor",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance keeps the conservative union of all confidential compartments",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance preserves unknown after later classified input",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance retains taint through nested agents, tool results, retries and derived values",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance marks a missing child receipt as unknown",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance tracks integrity independently of public classification",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "context provenance creates a separate root from registry-selected public form values",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity separates a human write workflow from a quote-only task in the same session",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity requires the user grant layer",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity requires the destination grant layer",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity keeps every parent restriction, even when a helper normally has more authority",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity enforces argument constraints independently in each layer",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity requires an unexpired grant at dispatch, including the delegated layer",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity checks each operation identity component { …(6) }",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity checks each operation identity component { …(6) }",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity checks each operation identity component { …(6) }",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity checks each operation identity component { …(6) }",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity checks each operation identity component { …(6) }",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity normalizes default ports and domain case; preserves a changed port",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects invalid origin https://supplier.example/private",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects invalid origin https://user@supplier.example",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects invalid origin https://supplier.example/?x=1",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects invalid origin https://supplier.example/#here",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects invalid origin http://supplier.example",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects invalid origin file:///test",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity requires new authorization for a changed post-redirect destination",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects wildcard writes in trusted policy",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects an invalid constraint instead of granting unconstrained access",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity rejects in-band policy changes",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "capability intersection and destination identity snapshots policy input and delegated grants",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit records only refused preflight attempts and distinguishes dispatch decisions",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit returns a distinct review requirement without an effect",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit binds review to canonical field values and consumes it before a reentrant write",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit binds reviews to the full invocation and operation identity",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit invalidates prepared approvals after policy changes",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit rechecks present taint before confirming and dispatching",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit enforces approval expiry at actual dispatch time",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit dispatches only canonical frozen arguments even if input mutates asynchronously",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit fails closed on a non-JSON value NaN",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit fails closed on a non-JSON value Infinity",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit fails closed on a non-JSON value undefined",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit fails closed on a non-JSON value 2026-12-10T13:00:48.662Z",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit fails closed on a non-JSON value Map {}",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit rejects accessors without executing them and rejects cycles",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit emits only registered operation metadata, including for rejected proposals",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit sanitizes handler failures and preserves uncertainty about the effect",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit sanitizes a rejected promise from a separate JavaScript realm",
+                                         "status":  "passed"
+                                     },
+                                     {
+                                         "name":  "review, dispatch and safe audit adopts a thenable once and sanitizes a rejection without changing synchronous results",
+                                         "status":  "passed"
+                                     }
+                                 ]
+                   }
+               ]
+}

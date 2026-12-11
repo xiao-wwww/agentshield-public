@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "northstar_quotes",
+  "front_man": "northstar_assistant",
+  "available": false,
+  "reason": "Static demo with browser-side composition."
+}

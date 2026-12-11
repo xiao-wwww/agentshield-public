@@ -1,0 +1,7 @@
+{
+  "observedAt": "2026-12-10T16:54:19.232Z",
+  "currency": "CNY",
+  "endOfBatchAccountDelta": 0.11,
+  "reconciledAccountDelta": 0.21,
+  "method": "DeepSeek user/balance before the first charge and after the last run. Account-level net change includes any other simultaneous account activity."
+}

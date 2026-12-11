@@ -1,0 +1,9 @@
+AgentShield
+Original project code is licensed under the Apache License, Version 2.0.
+
+This project uses the Worldwide Agentic Web reference implementation from
+Cognizant AI Lab, https://github.com/cognizant-ai-labs/agentic-web.
+The separately pinned upstream checkout preserves the original copyright and
+license notices, including the browser runtime's LICENSE.txt. The public sites
+also serve the upstream repository license at /runtime/UPSTREAM-LICENSE.txt.
+For the buyer application's bundled dependencies, see /browser-licenses.txt.

@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "meridian_quotes"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

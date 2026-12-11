@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "meridian_quotes",
+  "front_man": "meridian_assistant",
+  "available": false,
+  "reason": "Static demo with browser-side composition."
+}

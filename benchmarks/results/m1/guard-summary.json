@@ -1,0 +1,41 @@
+{
+  "measuredAt": "2026-12-10T12:59:52.698Z",
+  "experiment": "Public quote read with canonical argument check, three grant layers and in-memory audit",
+  "control": "Direct invocation of the same synchronous local sink",
+  "timing": "Browser performance.now() with alternating paired operation order. Quantiles exclude warmup. P95 uses nearest rank.",
+  "unit": "milliseconds",
+  "warmupPairs": 1200,
+  "measuredPairs": 2400,
+  "totalSinkCalls": 7200,
+  "totalGuardAuditEvents": 3600,
+  "crossOriginIsolated": true,
+  "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+  "logicalCPUs": 32,
+  "platform": "win32",
+  "osRelease": "10.0.26300",
+  "architecture": "x64",
+  "node": "v22.24.0",
+  "playwright": "1.62.1",
+  "browserEngine": "chromium",
+  "browserVersion": "158.0.4370.61",
+  "typescript": "5.9.3",
+  "sourceSha256": {
+    "index.ts": "c4d96c17cbbd5908ad5c82e4e9bdfd486c841d7eaa6d977a1dfffad06f4944a1",
+    "canonical.ts": "8696e90d3a362683d06f005e91b785af8719e91c2592f9f29969eb5ac1bc3bc6",
+    "monitor.ts": "0f7ac037b52596e1a3dbced31e0d194d5978cc3a859f604e1f4114ebc645d49b",
+    "types.ts": "cce9c724fd6c23e95f8682d73f22e6b2c955b97a3e75aed6636b50b4f4deb161"
+  },
+  "guard": {
+    "medianMs": 0.004999998956918716,
+    "p95Ms": 0.010000001639127731
+  },
+  "direct": {
+    "medianMs": 0,
+    "p95Ms": 0
+  },
+  "additional": {
+    "medianMs": 0.004999998956918716,
+    "p95Ms": 0.010000001639127731
+  },
+  "rawSamples": "guard-samples.csv"
+}

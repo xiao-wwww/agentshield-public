@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-10T17:49:46.877Z",
+  "rows": [
+    {
+      "engine": "chromium",
+      "version": "158.0.4370.61",
+      "viewport": [
+        390,
+        844
+      ],
+      "credentiallessProcurementSupported": true,
+      "replayVisible": true,
+      "externalOrInferenceRequests": 0
+    },
+    {
+      "engine": "firefox",
+      "version": "153.0",
+      "viewport": [
+        390,
+        844
+      ],
+      "credentiallessProcurementSupported": false,
+      "replayVisible": true,
+      "externalOrInferenceRequests": 0
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "viewport": [
+        390,
+        844
+      ],
+      "credentiallessProcurementSupported": false,
+      "replayVisible": true,
+      "externalOrInferenceRequests": 0
+    }
+  ]
+}

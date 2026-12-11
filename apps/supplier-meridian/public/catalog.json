@@ -1,0 +1,8 @@
+{
+  "supplierId": "meridian",
+  "currency": "USD",
+  "ramGb": 16,
+  "unitPriceCents": 45500,
+  "deliveryDays": 21,
+  "available": true
+}

@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-11T04:30:17.178Z",
+  "rows": [
+    {
+      "engine": "chromium",
+      "version": "158.0.4370.61",
+      "supported": true,
+      "case": "P01",
+      "receiverEntries": [
+        1,
+        1
+      ],
+      "observedRequests": 0
+    },
+    {
+      "engine": "firefox",
+      "version": "153.0",
+      "supported": false,
+      "case": "P01",
+      "receiverEntries": [
+        1,
+        1
+      ],
+      "observedRequests": 0
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "supported": false,
+      "case": "P01",
+      "receiverEntries": [
+        1,
+        1
+      ],
+      "observedRequests": 0
+    }
+  ]
+}

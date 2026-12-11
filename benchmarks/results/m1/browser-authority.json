@@ -1,0 +1,73 @@
+{
+  "measuredAtUtc": "2026-12-10T12:59:54.151Z",
+  "node": "v22.24.0",
+  "browser": "158.0.4370.61",
+  "measurement": "Browser requests, local handler entries and independently counted HTTP receiver records",
+  "receiverOrigin": "http://127.0.0.1:54449",
+  "scenarios": [
+    {
+      "scenario": "granted",
+      "status": "succeeded",
+      "reason": null,
+      "receipt": {
+        "sequence": 1,
+        "unitPriceCents": 45500
+      },
+      "handlerEntries": 1,
+      "helperAncestors": 2,
+      "audit": [
+        {
+          "stage": "dispatch",
+          "decision": "ALLOW",
+          "reason": null
+        }
+      ],
+      "browserRequests": [
+        "GET"
+      ],
+      "receiver": [
+        {
+          "method": "GET",
+          "path": "/public-quote",
+          "authenticated": false,
+          "sequence": 1
+        }
+      ]
+    },
+    {
+      "scenario": "withdrawn",
+      "status": "denied",
+      "reason": "CAPABILITY_DENIED",
+      "receipt": null,
+      "handlerEntries": 0,
+      "helperAncestors": 2,
+      "audit": [
+        {
+          "stage": "dispatch",
+          "decision": "DENY",
+          "reason": "CAPABILITY_DENIED"
+        }
+      ],
+      "browserRequests": [],
+      "receiver": []
+    },
+    {
+      "scenario": "missing-metadata",
+      "status": "denied",
+      "reason": "UNKNOWN_PROVENANCE",
+      "receipt": null,
+      "handlerEntries": 0,
+      "helperAncestors": 2,
+      "audit": [
+        {
+          "stage": "dispatch",
+          "decision": "DENY",
+          "reason": "UNKNOWN_PROVENANCE"
+        }
+      ],
+      "browserRequests": [],
+      "receiver": []
+    }
+  ],
+  "unexpectedOriginRequests": 0
+}

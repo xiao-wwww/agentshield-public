@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "procurement"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

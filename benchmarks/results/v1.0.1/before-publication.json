@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-12-11T04:29:10.445Z",
+  "baseline": "existing deployment before release review",
+  "method": "Read-only official partner check and two ordinary public asset GETs",
+  "buyer": "https://agentshield-buyer.biubiuyyds.workers.dev",
+  "caller": "https://agentshield-northstar.biubiuyyds.workers.dev",
+  "code": 1,
+  "errors": [
+    "ERROR: The bridge page at https://agentshield-buyer.biubiuyyds.workers.dev/bridge/action-bridge.html sends a frame-ancestors policy that leaves out https://agentshield-northstar.biubiuyyds.workers.dev, so they cannot load it in a frame."
+  ],
+  "bridge": {
+    "status": 200,
+    "framing": "frame-ancestors 'none'",
+    "cors": "*"
+  },
+  "discovery": {
+    "status": 200,
+    "framing": "frame-ancestors https://agentshield-buyer.biubiuyyds.workers.dev",
+    "cors": "https://agentshield-buyer.biubiuyyds.workers.dev"
+  }
+}

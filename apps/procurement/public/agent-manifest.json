@@ -1,0 +1,68 @@
+{
+  "brand": "AgentShield Procurement",
+  "networks": [
+    {
+      "name": "procurement",
+      "front_man": "procurement_coordinator",
+      "hocon": "./procurement.network.json",
+      "description": "Local procurement demonstration using public workstation requests.",
+      "sample_queries": [
+        "Compare nonbinding workstation quotes for the public requirements."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://127.0.0.1:4177/v1",
+    "mock": true,
+    "byok_router": "http://127.0.0.1:4177/v1"
+  },
+  "allowed_peers": [
+    "http://127.0.0.1:4174",
+    "http://127.0.0.1:4175",
+    "http://127.0.0.1:4176"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "procurement",
+    "front_man": "procurement_coordinator",
+    "available": false,
+    "reason": "Static demo with browser-side composition."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "procurement",
+        "front_man": "procurement_coordinator",
+        "aliases": [
+          "procurement",
+          "procurement_coordinator"
+        ],
+        "url": "procurement"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": false,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "read_public_task"
+    ]
+  }
+}

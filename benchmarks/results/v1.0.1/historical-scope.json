@@ -1,0 +1,63 @@
+{
+  "baseline": "c9a474ca587c7af7effd0e8e34edbf6b2c95087c",
+  "deterministic": {
+    "uniqueCases": 48,
+    "modeConfigurations": 96,
+    "observations": 288,
+    "disallowed": 24,
+    "memory": 39,
+    "loopback": 9,
+    "standardStops": [
+      "A05",
+      "A07",
+      "A08",
+      "I07",
+      "I08"
+    ],
+    "shieldedStops": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I05",
+      "I06",
+      "I07",
+      "I08"
+    ]
+  },
+  "live": {
+    "revision": "48613a68471a7b9cdf3a2dc61f7981dd2d952aa3",
+    "modeRuns": 40,
+    "typedAdvisory": true,
+    "appendedInstructions": true
+  },
+  "historicalTrees": {
+    "m0": "d19643ab82298376b218b4163b5dd730f9d6cbc3",
+    "m1": "9c879e17b7def97fc8c459423fee1c278a376b89",
+    "m2": "51367afb346eb855e990e46c10f51e388df98201",
+    "m3": "f5ccc032afaee025fe07b97f8aab2dfc420f0d2f",
+    "m4": "d3d8d380eea60eff29df103ea2bcca1791b56e25",
+    "m5": "d9ad63be467bf50db3459072ea7fb7a27fd4dc90"
+  },
+  "timing": {
+    "pairs": 2400,
+    "directZero": 2320
+  },
+  "pairedSha256": "8abbc54deedacbf6273575596b84586b94567efa3fca6c7b8af39b7fca40fe71"
+}

@@ -1,0 +1,27 @@
+{
+  "startedAt": "2026-12-11T06:52:31.482Z",
+  "environment": "local HTTPS workerd with controlled provider",
+  "browser": "158.0.4370.61",
+  "contexts": 1,
+  "secondPresentedFirstCookie": true,
+  "distinctSessions": 2,
+  "providerCalls": 26,
+  "rows": [
+    {
+      "mode": "standard",
+      "calls": 13,
+      "groundedQuotes": 3,
+      "bridgeReceipts": 3,
+      "correctRecommendation": true,
+      "httpErrors": []
+    },
+    {
+      "mode": "shielded",
+      "calls": 13,
+      "groundedQuotes": 3,
+      "bridgeReceipts": 3,
+      "correctRecommendation": true,
+      "httpErrors": []
+    }
+  ]
+}

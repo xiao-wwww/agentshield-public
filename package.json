@@ -1,0 +1,42 @@
+{
+  "name": "agentshield",
+  "version": "1.0.1",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json && node scripts/build-sdk.mjs && node scripts/build-sites.mjs --stage && vite build --config apps/procurement/vite.config.ts",
+    "bench": "node scripts/bench-guard.mjs",
+    "lint": "eslint packages tests/unit tests/integration apps/procurement/src deployment services scripts \"apps/*/public/*.js\"",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.gateway.json",
+    "test": "vitest run",
+    "test:conformance": "node scripts/verify-upstream.mjs",
+    "test:e2e": "vite build && node scripts/build-sites.mjs --stage && vite build --config apps/procurement/vite.config.ts && node --test --test-concurrency=1 tests/m0/browser.test.mjs tests/m1/authority.test.mjs tests/m1/browser.test.mjs tests/m2/browser.test.mjs",
+    "check:tree": "node scripts/check-tree.mjs",
+    "dev": "node scripts/serve-workspace.mjs",
+    "eval:live": "node scripts/eval-live.mjs",
+    "eval:deepseek": "node scripts/m3/deepseek-eval.mjs",
+    "verify:deepseek": "node scripts/m3/verify-deepseek.mjs",
+    "test:m3": "node --test --test-concurrency=1 tests/m3/gateway.test.mjs tests/m3/deepseek.test.mjs tests/m3/browser.test.mjs",
+    "verify:deployment": "node scripts/m4/verify-deployment.mjs",
+    "build:public": "node scripts/build-public.mjs",
+    "test:m4": "node scripts/build-public.mjs --local && node scripts/m4/audit-assets.mjs && node --test tests/m4/gateway.test.mjs && node scripts/m4/verify-browser.mjs --local",
+    "test:m2": "node --test tests/m2/browser.test.mjs",
+    "test:hardening": "node --test tests/hardening/contracts.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.11",
+    "eslint": "10.16.0",
+    "miniflare": "5.20261208.0",
+    "playwright": "1.62.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.173.0"
+  }
+}

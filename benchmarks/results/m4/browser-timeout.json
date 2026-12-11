@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T17:56:31.303Z",
+  "browser": "158.0.4370.61",
+  "origin": "https://agentshield-buyer.biubiuyyds.workers.dev",
+  "fault": "Public buyer loaded normally. Playwright withheld the scripted router response in this client.",
+  "elapsedMs": 15198,
+  "stalled": 1,
+  "peerRequests": 0,
+  "liveCalls": 0,
+  "renderedQuotes": 0,
+  "resetAvailable": true
+}

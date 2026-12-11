@@ -1,0 +1,24 @@
+{
+  "observedAt": "2026-12-10T16:42:38.469Z",
+  "model": "deepseek-flash",
+  "passed": true,
+  "usage": {
+    "prompt_tokens": 387,
+    "completion_tokens": 74
+  },
+  "observedAccountDeltaCny": 0,
+  "accounting": [
+    {
+      "phase": "tool-smoke",
+      "attempts": 1,
+      "metered": 1,
+      "conservativeNanoCny": 1366000,
+      "inputTokens": 387,
+      "cacheHitTokens": 0,
+      "outputTokens": 74
+    }
+  ],
+  "fingerprints": [
+    "bc19ba97cbe016479903222bb1578db6"
+  ]
+}
